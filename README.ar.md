@@ -10,7 +10,7 @@
 
 ويندوز 11 وويندوز 10 (إصدار 1809 أو أحدث)، 64 بت بمعالج Intel أو AMD&rlm; · 13 لغة · مجاني للاستعمال الشخصي وفي العمل
 
-[الموقع](https://dir3.app/ar/) · [أسئلة وأجوبة](https://dir3.app/ar/questions/) · [ملفاتي مشفّرة، ماذا أفعل؟](https://dir3.app/ar/encrypted/) · [English](README.md)
+[الموقع](https://dir3.app/ar/) · [أسئلة وأجوبة](https://dir3.app/ar/questions/) · [ملفاتي مشفّرة، ماذا أفعل؟](https://dir3.app/ar/encrypted/) · [المدونة](https://dir3.app/ar/blog/) · [English](README.md)
 
 </div>
 
@@ -114,6 +114,7 @@ Get-FileHash .\Dir3Setup.exe
 ## المساعدة والأمان والخصوصية
 
 - [أسئلة وأجوبة](https://dir3.app/ar/questions/)، وهي النص نفسه الموجود داخل البرنامج
+- [أدلة ومقارنات](https://dir3.app/ar/blog/): عشرة برامج ضد فيروس الفدية جنباً إلى جنب، وكيف تحمي قاعدة بيانات برنامج المحاسبة، وماذا يستطيع OneDrive و Google Drive و Dropbox أن يفعل
 - [أبلغ عن مشكلة، أو عن برنامج سليم أوقفه درع](https://github.com/hamzanabulse/dir3/issues/new/choose). يستطيع أي شخص أن يقرأ ما تكتبه هناك، وتستطيع أن تكتب بالعربية.
 - ليس عندك حساب على GitHub، أو تشفّرت ملفاتك ولا تعرف ماذا تفعل بعد ذلك؟ اكتب إلى [info@dir3.app](mailto:info@dir3.app).
 - [أبلغ عن ثغرة](SECURITY.ar.md) سراً

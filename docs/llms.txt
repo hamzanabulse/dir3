@@ -1,0 +1,31 @@
+# Dir3
+
+> Dir3 freezes a program that starts scrambling your files and brings the damaged files back from its own copies. Free at home and at work, in 13 languages.
+
+Dir3 is free at home and at work. It is new, made by one person, its source code is not public, and no independent laboratory has tested it yet. It does not decrypt files that are already encrypted, and it replaces neither an antivirus nor a backup.
+
+## Pages
+
+- [Dir3](https://dir3.app/): what it does, what it cannot do, what it changes on the computer, download
+- [Dir3: 59 questions and answers](https://dir3.app/questions/): What to do during an attack, how the copies work, what Dir3 cannot do and what it sends. The same answers as inside the program.
+- [32 Windows settings to check against ransomware](https://dir3.app/doors/): Remote Desktop, old file sharing, accounts without a password, a firewall that is off: 32 settings attackers count on, with the reason for each and what to mind before you change it.
+- [Files encrypted by ransomware: what to do first](https://dir3.app/encrypted/): What to pull out, what to leave alone, what never to delete, and where to look for a free key. Step by step, without buying anything.
+- [Dir3 for the press](https://dir3.app/press/): facts, limits, pictures and films
+
+## Blog
+
+- [The 10 best ransomware protection programs for Windows, compared](https://dir3.app/blog/best-ransomware-protection/): Ten programs against ransomware for Windows 10 and 11, six of them free: what each one really does, whether it brings damaged files back, and what it costs.
+- [Controlled folder access vs Dir3: is the protection in Windows enough?](https://dir3.app/blog/controlled-folder-access/): What the ransomware protection in Windows does, how to switch it on, why it sometimes blocks harmless programs, and what it cannot do.
+- [Antivirus, anti-ransomware or backup: which do you need?](https://dir3.app/blog/antivirus-anti-ransomware-backup/): One keeps viruses out, one stops what gets through, and one helps when everything else has failed. What each does, and what to do if you have one hour.
+- [How to protect the database of your accounting program from ransomware](https://dir3.app/blog/accounting-database-ransomware/): Which file holds your invoices, how to copy it so that the copy really opens, what Access and SQL Server need, and what never to do with a scrambled database.
+- [Do OneDrive, Google Drive and Dropbox protect you from ransomware?](https://dir3.app/blog/onedrive-google-drive-dropbox-ransomware/): Online storage copies scrambled files too. But all three keep older versions for some time: how long, in which plan, and what to do first after an attack.
+- [Bitdefender vs Acronis vs Dir3: who brings your files back?](https://dir3.app/blog/bitdefender-acronis-dir3/): Three programs that bring back files damaged by ransomware: where the copies come from, which files are covered, how far back you can go and what it costs.
+- [Malwarebytes vs Dir3: does the free version stop ransomware?](https://dir3.app/blog/malwarebytes-free-ransomware/): No. Malwarebytes lists ransomware protection for Windows as paid. What the free version is good for, what the paid one costs, and what else is free.
+- [Kaspersky Anti-Ransomware Tool vs Dir3: two free programs compared](https://dir3.app/blog/kaspersky-anti-ransomware-tool/): Both are free and run beside your antivirus. One comes from a large company and knows old Windows, the other keeps copies of your files. Which one fits you?
+- [ZoneAlarm Anti-Ransomware is ending: what to use instead](https://dir3.app/blog/zonealarm-anti-ransomware-alternative/): No new purchases or renewals after 31 December 2026, support until the end of 2027. What that means for you, and which programs also bring files back.
+
+## Optional
+
+- [Privacy](https://dir3.app/privacy/): what Dir3 stores and what it connects to
+- [What is new](https://dir3.app/changes/): versions
+- [Other languages](https://dir3.app/sitemap.xml): every page exists in 13 languages, en, ar, tr, de, fr, es, pt-BR, ru, ur, fa, hi, id, zh-Hans

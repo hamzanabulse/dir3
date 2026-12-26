@@ -10,7 +10,7 @@
 
 Windows 11 and Windows 10 (1809 or later), 64-bit Intel or AMD · 13 languages · free for private use and at work
 
-[Website](https://dir3.app/) · [Questions and answers](https://dir3.app/questions/) · [My files are encrypted, what now?](https://dir3.app/encrypted/) · [العربية](README.ar.md)
+[Website](https://dir3.app/) · [Questions and answers](https://dir3.app/questions/) · [My files are encrypted, what now?](https://dir3.app/encrypted/) · [Blog](https://dir3.app/blog/) · [العربية](README.ar.md)
 
 </div>
 
@@ -146,6 +146,7 @@ After 2 to 11, 14 and 15 everything is as it was before.
 ## Help, security, privacy
 
 - [Questions and answers](https://dir3.app/questions/), the same text as in the program
+- [Guides and comparisons](https://dir3.app/blog/): ten programs against ransomware side by side, how to protect the database of an accounting program, and what OneDrive, Google Drive and Dropbox can do
 - [Report a fault, or a harmless program that Dir3 stopped](https://github.com/hamzanabulse/dir3/issues/new/choose). Everybody can read what you write there.
 - No GitHub account, or your files are encrypted and you do not know what to do next? Write to [info@dir3.app](mailto:info@dir3.app), in English or Arabic if you can.
 - [Report a security hole](SECURITY.md) privately
