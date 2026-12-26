@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dir3.app/sitemap.xml

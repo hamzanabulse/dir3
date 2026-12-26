@@ -1,0 +1,42 @@
+name: Dir3 stopped a harmless program · درع أوقف برنامجاً سليماً
+description: A program that you trust was frozen or held · برنامج تثق به جمّده درع أو أوقفه
+labels: [false alarm]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this page. The names of your own files are not needed. If you are not sure that the program is harmless, leave it frozen.
+
+        يستطيع أي شخص أن يقرأ هذه الصفحة. لا حاجة إلى أسماء ملفاتك. إذا لم تكن متأكداً من أن البرنامج سليم فاتركه مجمّداً.
+  - type: input
+    id: program
+    attributes:
+      label: Name and version of the program, and where it comes from · اسم البرنامج وإصداره، ومن أين حصلت عليه
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: What was the program doing? · ماذا كان البرنامج يفعل؟
+      description: For example a backup, an export of photos, an update · مثل نسخ احتياطي، أو تصدير صور، أو تحديث
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What did Dir3 give as the reasons? · ما الأسباب التي ذكرها درع؟
+      description: Page “Incidents”, open the incident. Take out private names. · صفحة «الحوادث»، افتح الحادثة. احذف الأسماء الخاصة.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Dir3 · إصدار درع
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows · إصدار ويندوز
+      placeholder: Windows 11 25H2
+    validations:
+      required: true

@@ -1,0 +1,40 @@
+name: A problem · مشكلة
+description: Something does not work as it should · شيء لا يعمل كما يجب
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this page. Take out names, addresses, phone numbers and passwords first, from pictures too. **Never attach a virus.** A security hole? [Report it privately](https://github.com/hamzanabulse/dir3/security/advisories/new).
+
+        يستطيع أي شخص أن يقرأ هذه الصفحة. احذف الأسماء والعناوين وأرقام الهاتف وكلمات السر أولاً، ومن الصور أيضاً. **لا ترفق أي فيروس.** وجدت ثغرة؟ [أبلغ عنها سراً](https://github.com/hamzanabulse/dir3/security/advisories/new).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? · ماذا حدث، وماذا توقعت؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do just before? · ماذا فعلت قبل ذلك مباشرة؟
+  - type: input
+    id: version
+    attributes:
+      label: Version of Dir3 · إصدار درع
+      description: At the bottom of the settings · في آخر صفحة الإعدادات
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows · إصدار ويندوز
+      description: Press the Windows key and R, type winver, press Enter · اضغط مفتاح ويندوز مع R، ثم اكتب winver واضغط Enter
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: input
+    id: antivirus
+    attributes:
+      label: Your antivirus, if it is not Windows Defender · مضاد الفيروسات، إذا لم يكن Windows Defender

@@ -1,0 +1,11 @@
+name: An idea or a correction · فكرة أو تصحيح
+description: For wrong words in one of the 13 languages too · وأيضاً لخطأ في إحدى اللغات الثلاث عشرة
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea, or the sentence and how it should read · فكرتك، أو الجملة وكيف يجب أن تكون
+      description: Write in English or Arabic if you can · اكتب بالعربية أو الإنكليزية إذا استطعت
+    validations:
+      required: true

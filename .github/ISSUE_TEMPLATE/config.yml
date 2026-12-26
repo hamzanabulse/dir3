@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: My files are encrypted right now · ملفاتي مشفّرة الآن
+    url: https://dir3.app/encrypted/
+    about: Do this first · افعل هذا أولاً
+  - name: Questions and answers · أسئلة وأجوبة
+    url: https://dir3.app/questions/
+    about: 59 answers, the same as in the program · 59 جواباً، وهي نفسها الموجودة في البرنامج
+  - name: A security hole · ثغرة أمنية
+    url: https://github.com/hamzanabulse/dir3/security/advisories/new
+    about: Privately, please · سراً من فضلك
