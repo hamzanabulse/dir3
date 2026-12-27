@@ -53,7 +53,7 @@ How it notices an attack, in short: it follows file changes and new programs thr
 
 | What | Where |
 |---|---|
-| Program | `C:\Program Files\Dir3`, about 187 MB |
+| Program | `C:\Program Files\Dir3`, about 166 MB |
 | Saved copies, settings, log | `C:\ProgramData\Dir3`, at most 100 GB unless you change it. Copies are compressed and encrypted (AES-256-GCM), and ordinary programs cannot open the folder. When the disk has less than 10 GB free (a small disk: less than a twentieth), Dir3 makes no new copies, tells you, and keeps watching. You can move the copies to another disk inside the computer. |
 | Other folders | `%LOCALAPPDATA%\Dir3` for each user (log, size and place of the window), `C:\Windows\Logs\Dir3` (log of the setup), and after an attack a folder “Dir3 Quarantine” on the disk where scrambled files were put aside |
 | Service | `Dir3Guard`, shown as “Dir3 Ransomware Guard”. It starts with Windows, in safe mode too, and runs as SYSTEM, because it has to see and suspend any program. It cannot be stopped from the list of services, so that an attacker cannot simply switch it off. You can pause Dir3 in its window, for up to eight hours, and remove it in the Windows settings. |
@@ -93,11 +93,13 @@ This shows that the download is complete and is the file of this release. It doe
 
 When you open the file, a blue window says that Windows protected your PC, because Windows does not know the file yet. If the hash is right, choose “More info”, then “Run anyway”. If it is different, delete the file and [report it](https://github.com/hamzanabulse/dir3/issues/new/choose).
 
+If your antivirus complains about Dir3, leave it switched on and [tell us](https://github.com/hamzanabulse/dir3/issues/new/choose) its name and what it said. We report the mistake to its maker. Some of them took version 1.0.0 for something harmful, because Dir3 knows the names and commands that attackers use. What the engines say about a file can be read by its hash on [VirusTotal](https://www.virustotal.com/). [How to tell a false alarm from a real one](https://dir3.app/blog/wacatac-false-positive/).
+
 ## How it was tested
 
 All tests so far are the maker’s own. Nobody independent has repeated them.
 
-- Before a release, 1009 automatic tests of the engine and 517 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
+- Before a release, 1017 automatic tests of the engine and 509 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
 - The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, and attempts to switch Dir3 off. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.
 - Not tried yet: real ransomware, Windows 10, restarts and safe mode, a network of several real computers, and weeks of daily work.
 

@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../f/latin-bold.woff2" as="font" type="font/woff2" crossorigin>
 <script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../style.css?c1ec2235">
-<script src="../site.js?3273c7f4" defer></script>
+<link rel="stylesheet" href="../style.css?c44ec600">
+<script src="../site.js?6006107c" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to the text</a>
 <div class="alarm"><div class="wide"><p><b>Are your files encrypted?</b> <a href="../encrypted/">Do this first</a>.</p></div></div><header class="top"><div class="wide">
@@ -24,6 +24,16 @@
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main"><div class="wide page"><div class="prose"><h1>What is new in Dir3</h1>
+<h2>1.0.1</h2>
+<p>27 December 2026</p>
+<ul>
+<li>Some antivirus programs took version 1.0.0 for something harmful. Dir3 knows the names and commands that attackers use, and these words stood in the middle of its code. They are now in one plain list inside the program, where every examiner can read what they are for. The program that removes Dir3 was two programs joined in one file, which looked suspicious as well. They are now two ordinary files. If your antivirus still complains, please <a rel="noopener" href="https://github.com/hamzanabulse/dir3/issues">tell us</a> and leave the antivirus switched on. <a rel="noopener" href="https://dir3.app/blog/wacatac-false-positive/">How to check such a warning yourself</a>.</li>
+<li>A program that locks one field in each of its files is no longer taken for an attacker. Until now this could happen by chance when it changed many files one after the other.</li>
+<li>If a program had saved a file a few seconds before an attacker changed it, Dir3 could freeze that harmless program as well. It now waits until Windows has said who made that very change.</li>
+<li>The setup file is smaller: 45 MB instead of 53 MB. Parts that Dir3 never uses were left out.</li>
+<li>On the website: the number of downloads, and news by e-mail for those who sign up. <a href="../privacy/">Privacy</a> says what that means for your data.</li>
+</ul>
+<p>Your settings and all saved copies stay as they are when you update.</p>
 <h2>1.0.0</h2>
 <p>26 December 2026</p>
 <p>The first public version.</p>

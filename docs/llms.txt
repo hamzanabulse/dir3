@@ -23,6 +23,7 @@ Dir3 is free at home and at work. It is new, made by one person, its source code
 - [Malwarebytes vs Dir3: does the free version stop ransomware?](https://dir3.app/blog/malwarebytes-free-ransomware/): No. Malwarebytes lists ransomware protection for Windows as paid. What the free version is good for, what the paid one costs, and what else is free.
 - [Kaspersky Anti-Ransomware Tool vs Dir3: two free programs compared](https://dir3.app/blog/kaspersky-anti-ransomware-tool/): Both are free and run beside your antivirus. One comes from a large company and knows old Windows, the other keeps copies of your files. Which one fits you?
 - [ZoneAlarm Anti-Ransomware is ending: what to use instead](https://dir3.app/blog/zonealarm-anti-ransomware-alternative/): No new purchases or renewals after 31 December 2026, support until the end of 2027. What that means for you, and which programs also bring files back.
+- [Trojan:Win32/Wacatac.B!ml: a virus or a false alarm?](https://dir3.app/blog/wacatac-false-positive/): Defender reports Trojan:Win32/Wacatac.B!ml. The name alone does not tell you whether it is real. Five checks before you delete the file or let it through.
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # Privacy
 
-Last changed: 26 December 2026
+Last changed: 27 December 2026
 
 **In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it, and no statistics except two numbers that everybody can see: how often the version file was read, and how often the setup file was downloaded. There is no account.
 
@@ -19,7 +19,11 @@ Last changed: 26 December 2026
 
 ## The website
 
-The website of Dir3 is on GitHub Pages. It sets no cookies, counts no visitors and loads nothing from other companies. GitHub, which runs the servers, stores the internet addresses of visitors for security. The download comes from GitHub as well. More about this: [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+The website of Dir3 is on GitHub Pages. It sets no cookies and counts no visitors. GitHub, which runs the servers, stores the internet addresses of visitors for security. The download comes from GitHub as well. More about this: [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+**The number of downloads** on the first page comes from GitHub. Your browser asks GitHub for it when the page opens, and again every five minutes while you look at it. GitHub sees your internet address, as it does for the page itself.
+
+**News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
 
 ## Who is responsible
 

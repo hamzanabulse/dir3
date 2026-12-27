@@ -1,4 +1,5 @@
-// The small things of the site: the menu on phones, the pictures and doors that follow the reader, the button that copies a number, a line for readers whose language exists here. Nothing is stored and nothing is sent.
+// The small things of the site: the menu on phones, the pictures and doors that follow the reader, the button that copies a number, a line for readers whose language exists here, the number of downloads, the sign-up to the letters.
+// Nothing is stored. The first page asks GitHub how often the setup was downloaded; an address is sent only when somebody presses the button for the letters.
 (() => {
   const all = document.documentElement; all.classList.add('js');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -34,6 +35,41 @@
     const words = b.textContent; b.hidden = false;
     b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent.trim()); b.textContent = b.dataset.done; setTimeout(() => { b.textContent = words; }, 2000); } catch { }
+    });
+  }
+
+  // how often the setup was downloaded. GitHub counts; what stands in the page is the number of the day it was built, and it stays when GitHub does not answer
+  const counts = [...document.querySelectorAll('[data-count]')];
+  if (counts.length) {
+    let shown = +counts[0].textContent.replace(/\D/g, ''), run = 0, last = 0;
+    const show = n => { for (const x of counts) x.textContent = String(n).replace(/\B(?=(\d{3})+$)/g, x.dataset.count); };
+    const go = to => {
+      cancelAnimationFrame(run); const from = shown, t0 = performance.now(); if (to <= from) return; shown = to;
+      if (calm.matches) return show(to);
+      const tick = t => { const k = Math.min(1, (t - t0) / 1400); show(Math.round(from + (to - from) * (1 - (1 - k) ** 3))); if (k < 1) run = requestAnimationFrame(tick); }; run = requestAnimationFrame(tick);
+    };
+    const ask = async () => {
+      if (document.hidden || Date.now() - last < 290000) return; last = Date.now();
+      try {
+        const r = await fetch('https://api.github.com/repos/hamzanabulse/dir3/releases?per_page=100', { credentials: 'omit', headers: { Accept: 'application/vnd.github+json' } }); if (!r.ok) return;
+        go((await r.json()).flatMap(x => x.assets).filter(x => x.name === 'Dir3Setup.exe').reduce((n, x) => n + x.download_count, 0));
+      } catch { }
+    };
+    ask(); setInterval(ask, 300000); document.addEventListener('visibilitychange', ask);
+  }
+
+  // the letters: the address goes to the company that sends them, and only when the button is pressed
+  const news = document.querySelector('[data-news]');
+  if (news) {
+    const field = news.elements.email, button = news.querySelector('button'), said = document.querySelector('.said'), words = k => document.querySelector(`[data-say="${k}"]`).innerHTML;
+    const say = k => { said.className = 'said ' + k; said.innerHTML = k ? words(k) : ''; field.setAttribute('aria-invalid', k === 'bad'); };
+    field.addEventListener('input', () => { if (said.className !== 'said ') say(''); });
+    news.addEventListener('submit', async e => {
+      e.preventDefault(); if (button.disabled) return; const email = field.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(email)) { say('bad'); field.focus(); return; }
+      button.disabled = true; say('');
+      let r = null; try { r = await fetch(`https://reach.hostinger.com/api/v1/forms/${news.dataset.news}/submit`, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) }); } catch { }
+      button.disabled = false; const k = r?.ok ? 'done' : r?.status === 422 ? 'bad' : 'fail'; say(k); if (k === 'done') news.hidden = true; if (k === 'bad') field.focus();
     });
   }
 

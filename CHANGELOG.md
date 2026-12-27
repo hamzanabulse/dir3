@@ -1,5 +1,17 @@
 # What is new in Dir3
 
+## 1.0.1
+
+27 December 2026
+
+- Some antivirus programs took version 1.0.0 for something harmful. Dir3 knows the names and commands that attackers use, and these words stood in the middle of its code. They are now in one plain list inside the program, where every examiner can read what they are for. The program that removes Dir3 was two programs joined in one file, which looked suspicious as well. They are now two ordinary files. If your antivirus still complains, please [tell us](https://github.com/hamzanabulse/dir3/issues) and leave the antivirus switched on. [How to check such a warning yourself](https://dir3.app/blog/wacatac-false-positive/).
+- A program that locks one field in each of its files is no longer taken for an attacker. Until now this could happen by chance when it changed many files one after the other.
+- If a program had saved a file a few seconds before an attacker changed it, Dir3 could freeze that harmless program as well. It now waits until Windows has said who made that very change.
+- The setup file is smaller: 45 MB instead of 53 MB. Parts that Dir3 never uses were left out.
+- On the website: the number of downloads, and news by e-mail for those who sign up. [Privacy](PRIVACY.md) says what that means for your data.
+
+Your settings and all saved copies stay as they are when you update.
+
 ## 1.0.0
 
 26 December 2026

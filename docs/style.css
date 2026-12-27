@@ -98,8 +98,13 @@ img { display: block; max-width: 100%; height: auto }
 [dir=rtl] .hero h1 { letter-spacing: 0; line-height: 1.32; max-width: 10.5em }
 :is(:lang(hi), :lang(zh)) .hero h1 { letter-spacing: 0; line-height: 1.3 }
 .hero .say { margin-top: 20px; font-size: 1.14em; max-width: 25.6em; color: #d3def3 }
-.hero .button { margin-top: 28px }
 .show .facts { color: #9db0d3; max-width: 33em }
+.take-it { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 28px }
+.count { display: flex; align-items: center; gap: 14px; color: #9db0d3; font-size: .92rem; line-height: 1.4 }
+.count b { font-size: 2.1rem; line-height: 1; color: #eef3fc; font-variant-numeric: tabular-nums }
+.count small { display: block; font-size: inherit }
+.count span { padding-inline-start: 14px; border-inline-start: 1px solid var(--night-line) }
+[data-count] { font-variant-numeric: tabular-nums }
 .phone { display: none; margin-top: 22px; font-weight: 700 }
 @media (hover: none) and (pointer: coarse) { .phone { display: block } }
 .go-on { position: absolute; bottom: 26px; inset-inline-start: 0; display: flex; align-items: center; gap: 12px; color: #9db0d3; font-size: .95em }
@@ -334,6 +339,28 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .last .button { margin-top: 26px }
 .last .facts { color: #9db0d3 }
 
+/* the letters */
+.news .wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px var(--gap); align-items: start }
+:is(.next, .blog) + .news { background: var(--tint) }
+.news h2 { font-size: clamp(1.5rem, 2.7vw, 2.1rem) }
+.news h2 + p { margin-top: 14px; max-width: 34em }
+.news label { font-weight: 700 }
+.news form { display: none }
+.js .news form:not([hidden]) { display: block }
+.news form div { display: flex; gap: 10px; margin-top: 8px }
+.news input { flex: 1 1 auto; min-width: 0; font: inherit; color: var(--ink); background: var(--page); border: 1px solid #8794ad; border-radius: 6px; padding: 11px 15px }
+[dir=rtl] .news input { text-align: right }
+.news input::placeholder { color: var(--soft); opacity: .8 }
+.news input[aria-invalid=true] { border-color: var(--red) }
+.news .button { font-family: inherit; font-size: inherit; border: 0; cursor: pointer; white-space: nowrap }
+.news .button:disabled { opacity: .55; cursor: default; transform: none; filter: none }
+.said:empty { display: none }
+.said { margin-top: 12px }
+.said:is(.bad, .fail) { color: var(--red) }
+.said.done { margin-top: 0; padding-inline-start: 18px; border-inline-start: 3px solid var(--blue); max-width: 34em }
+@media (max-width: 860px) { .news .wide { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 460px) { .news form div { flex-direction: column } .news .button { width: 100% } }
+
 .ask { margin-top: 30px; border-top: 1px solid var(--line) }
 .ask details { border-bottom: 1px solid var(--line) }
 .ask summary { cursor: pointer; font-weight: 700; padding: 14px 0; list-style-position: outside; margin-inline-start: 1.2em }
@@ -344,6 +371,8 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .plain li + li { margin-top: 12px }
 .gift { margin-top: 18px; display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap }
 .gift .mono { font-size: 1.35rem; font-weight: 700; letter-spacing: .03em }
+.copy { font: 700 .95rem/1.5 var(--text); color: var(--blue); background: none; border: 1px solid currentColor; border-radius: 6px; padding: 5px 16px; cursor: pointer }
+.copy:hover { background: var(--blue); color: var(--blue-ink) }
 .small { color: var(--soft); font-size: .95em; margin-top: 12px }
 
 /* the other pages */
