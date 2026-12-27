@@ -24,6 +24,22 @@
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main"><div class="wide page"><div class="prose"><h1>What is new in Dir3</h1>
+<h2>1.0.2</h2>
+<p>27 December 2026</p>
+<ul>
+<li>An attacker that is done before Dir3 can freeze it is now known again when it comes back. Until now it could start once more while the attack was still waiting for your decision, for example together with Windows, and nobody held it at its start. A file you had saved in between could then be hurt as well. It is now frozen as soon as it starts. The same is true for a program that you stopped earlier, when it starts before Dir3 does or while the protection is paused.</li>
+<li>After a very fast attack on hundreds of files, the button “Stop it and restore my files” had to wait behind many repeated checks, and the window could lose its connection to the protection. The checks no longer pile up. In our test with 600 scrambled files, all of them were back about one second after the click.</li>
+<li>One damaged page in the index of the saved copies, for example after a bad spot on the disk, could make Dir3 put all saved copies aside and begin anew, or keep the protection from starting. The copies were not lost, but Dir3 could not show them any more. It now goes back to the spare index by itself. If there is none, it builds the index again from the saved copies. One file in the folder of the saved copies that another program is holding, or that the disk cannot read, no longer keeps the protection from starting either.</li>
+<li>While the index was being built again from the saved copies, the nightly tidy-up could delete parts of versions that had not been read yet. It now waits until everything has been read. If the power goes in the middle of it, or another program is holding one of the files, Dir3 remembers what it has not read yet and goes on with it later.</li>
+<li>If the window of Dir3 was opened in the very moment in which the protection started, it could wait a quarter of a minute for an answer. That is repaired.</li>
+<li>Three small faults around the copy outside (on a disk, in a network folder or in S3 storage) are repaired. If Dir3 wrote its list of saved versions there in the very moment of the nightly tidy-up, a new computer could later call the copy damaged although it was sound. Versions that had been set aside after damage on this computer and then came back were missing from that list until the next complete one was written. And opening the copy could fail with “The file is open in another program”, because an antivirus program was just looking at one of our own files. After the update, Dir3 writes one complete list by itself.</li>
+<li>If the connection broke while a copy outside was being opened, every further try failed until Windows was restarted, or the copy was called damaged although only the disk or the network was gone. Now Dir3 says that the place cannot be reached, and the next try works at once.</li>
+<li>Smaller things: a script of yours is no longer frozen only because its command line looks like that of an attacker. When two people are signed in to one computer, a program that both have used for long goes on for the one who has nothing to do with the attack. A program that you allow by hand is no longer held because you had stopped it before. A program that starts again in the very second of your click follows the same decision. An empty file that an attacker had just made no longer stays behind.</li>
+<li>After the last button of the setup, the window of Dir3 could open behind the folder you had started the setup from, and only its icon in the taskbar showed it. It now opens in front. The window of the setup itself could be hidden in the same way after “Run anyway”. That is repaired as well.</li>
+<li>Tried for the first time, in Windows Sandbox: Windows is restarted while an attack is waiting for your decision, and the attacking program starts again together with Windows. This trial showed us the first fault in this list. Now the protection is running before the desktop appears, it freezes the program at its start, and a file saved just before the restart stays whole.</li>
+<li>On the website: how to keep the downloaded file in Microsoft Edge, step by step.</li>
+</ul>
+<p>If you have an older version, install this one over it. Your settings and all saved copies stay as they are.</p>
 <h2>1.0.1</h2>
 <p>27 December 2026</p>
 <ul>

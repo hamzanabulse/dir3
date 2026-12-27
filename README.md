@@ -83,7 +83,7 @@ Dir3 never downloads or installs a new version by itself. It only tells you that
 
 ## Check your download
 
-Get Dir3 only from [this page](https://github.com/hamzanabulse/dir3/releases) or from the [website](https://dir3.app/). Your browser may hold the file back, because few people have downloaded it so far. Open the list of downloads and choose to keep it. Then compare the SHA-256 hash of your file with the one in `SHA256SUMS.txt` of the same release:
+Get Dir3 only from [this page](https://github.com/hamzanabulse/dir3/releases) or from the [website](https://dir3.app/). Your browser may hold the file back, because few people have downloaded it so far. Open the list of downloads and choose to keep it. In Microsoft Edge, point at the file in that list, click the three dots and “Keep”, then the small arrow beside “Delete”, and choose “Keep anyway”. Then compare the SHA-256 hash of your file with the one in `SHA256SUMS.txt` of the same release:
 
 ```powershell
 Get-FileHash .\Dir3Setup.exe
@@ -91,7 +91,7 @@ Get-FileHash .\Dir3Setup.exe
 
 This shows that the download is complete and is the file of this release. It does not show who made it. Only a signature could, and Dir3 has none yet.
 
-When you open the file, a blue window says that Windows protected your PC, because Windows does not know the file yet. If the hash is right, choose “More info”, then “Run anyway”. If it is different, delete the file and [report it](https://github.com/hamzanabulse/dir3/issues/new/choose).
+When you open the file, a blue window may say that Windows protected your PC, because Windows does not know the file yet. If the hash is right, choose “More info”, then “Run anyway”. If it is different, delete the file and [report it](https://github.com/hamzanabulse/dir3/issues/new/choose).
 
 If your antivirus complains about Dir3, leave it switched on and [tell us](https://github.com/hamzanabulse/dir3/issues/new/choose) its name and what it said. We report the mistake to its maker. Some of them took version 1.0.0 for something harmful, because Dir3 knows the names and commands that attackers use. What the engines say about a file can be read by its hash on [VirusTotal](https://www.virustotal.com/). [How to tell a false alarm from a real one](https://dir3.app/blog/wacatac-false-positive/).
 
@@ -99,9 +99,9 @@ If your antivirus complains about Dir3, leave it switched on and [tell us](https
 
 All tests so far are the maker’s own. Nobody independent has repeated them.
 
-- Before a release, 1017 automatic tests of the engine and 509 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
-- The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, and attempts to switch Dir3 off. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.
-- Not tried yet: real ransomware, Windows 10, restarts and safe mode, a network of several real computers, and weeks of daily work.
+- Before a release, 1058 automatic tests of the engine and 509 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
+- The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.
+- Not tried yet: real ransomware, Windows 10, safe mode, a network of several real computers, and weeks of daily work.
 
 You can try it yourself. The page “Try the protection” makes 40 worthless files in a folder of its own and starts a small program that scrambles only those, the way ransomware does.
 

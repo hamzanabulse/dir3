@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>Version</td>
-<td>1.0.1, 27 December 2026</td>
+<td>1.0.2, 27 December 2026</td>
 </tr>
 <tr>
 <td>Price</td>
@@ -93,9 +93,9 @@
 </ul>
 <h2>How it was tested</h2>
 <ul>
-<li>Before a release, 1017 automatic tests of the engine and 509 of the setup have to pass.</li>
-<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, and attempts to switch Dir3 off. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.</li>
-<li>Not tried yet: real ransomware, Windows 10, restarts and safe mode, a network of several real computers, and weeks of daily work.</li>
+<li>Before a release, 1058 automatic tests of the engine and 509 of the setup have to pass.</li>
+<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.</li>
+<li>Not tried yet: real ransomware, Windows 10, safe mode, a network of several real computers, and weeks of daily work.</li>
 </ul>
 <h2>If you want to test it</h2>
 <p>The page “Try the protection” makes 40 worthless files in a folder of its own and starts a small program that scrambles only those. It takes about half a minute and shows the whole way: the alarm, the frozen program, the files that come back. Dir3 also runs in Windows Sandbox. If you test it with real ransomware, please use a computer without important files that is cut off from your network. If Dir3 fails, tell us how. That helps more than praise.</p>
