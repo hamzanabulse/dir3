@@ -65,7 +65,7 @@
 <h2 id="why">为什么无害程序会得到这个名称</h2>
 <p>往往是三件事凑在一起：程序是新的，下载的人很少，而且没有数字签名。Windows <a rel="noopener" href="https://learn.microsoft.com/zh-cn/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/">会看文件的信誉</a>，没有信誉的文件被视为风险更高。这很合理，因为新的恶意软件一开始看上去也是这样。</p>
 <p>对 Dir3 来说还有第四件事。它防护勒索软件，所以必须知道攻击者使用的名称和命令，还必须能够停止其他程序。在根据相似程度作判断的扫描引擎看来，看门人和小偷有点像。</p>
-<p>1.0.0 发布时，VirusTotal 上 70 个扫描引擎中有 4 个报警。在 1.0.1 中，我们把 Dir3 查找的词语放进一份公开可读的清单，每位检查者都能看到它们的用途。原来由两个程序合成的一个文件，也变成了两个普通文件。事情并没有就此结束：2026年12月27日，<a rel="noopener" href="https://www.virustotal.com/gui/file/504738d8ab8a9ca72021834d149d934ca956100d551dd18354aa1b8e859f98db">68 个引擎中仍有 3 个</a>对 1.0.1 报警，其中包括 Microsoft 的引擎。我们没有像攻击者那样，把文件一改再改，直到没有引擎报警为止。我们的做法是向这三家逐一报告误报。现在仍然缺少的是数字签名，它每年都要花钱。</p>
+<p>1.0.0 发布时，VirusTotal 上 70 个扫描引擎中有 4 个报警。在 1.0.1 中，我们把 Dir3 查找的词语放进一份公开可读的清单，每位检查者都能看到它们的用途。原来由两个程序合成的一个文件，也变成了两个普通文件。事情并没有就此结束：2026年12月27日，<a rel="noopener" href="https://www.virustotal.com/gui/file/41be02cc21b27d544be6149177c21c6c3bdecb287b460521a9e8bc17787604bb">70 个引擎中仍有 4 个</a>对 1.0.2 报警，其中包括 Microsoft 的引擎。我们没有像攻击者那样，把文件一改再改，直到没有引擎报警为止。我们的做法是向每一家能找到联系方式的厂商报告误报。现在仍然缺少的是数字签名，它每年都要花钱。</p>
 <p>所以，也请不要只听我们的一面之词。我们文件的校验值就写在下载按钮旁，这五项检查对 Dir3 同样适用。</p>
 <p class="aside">Dir3 是我们开发的，请在阅读我们的对比时考虑到这一点。关于其他软件的说法来自其开发商自己的网页，我们于2026年12月27日查阅。我们没有测试过它们。发现错误？请写信至 <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a>。</p></div>
 <nav class="toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#name">这个名称说明什么</a></li><li><a href="#signs">真威胁还是误报：对照各种迹象</a></li><li><a href="#check">五项检查</a></li><li><a href="#opened">如果您已经打开了文件</a></li><li><a href="#false">如果是误报</a></li><li><a href="#why">为什么无害程序会得到这个名称</a></li></ol></nav></div>
