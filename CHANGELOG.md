@@ -39,7 +39,7 @@ The first public version.
 - Freezes a program that scrambles your files, shows its name and restores the damaged files from its own copies.
 - Keeps versions of documents, photos and databases, including databases that are open, in an encrypted vault.
 - Outside copy on a USB disk, another computer or online storage (S3), encrypted before it leaves.
-- Checks 32 settings of Windows that attackers count on, and closes 22 of them with one button.
+- Checks 32 settings of Windows that attackers count on, and closes 22 of them with one button each.
 - Holds unknown programs that start at a risky moment and asks you.
 - Holds commands that delete the shadow copies and restore points of Windows, if it sees them in time, and asks you.
 - Alerts on your phone through ntfy, Telegram or an address of your own.

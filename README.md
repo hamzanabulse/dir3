@@ -37,7 +37,7 @@ Windows 11 and Windows 10 (1809 or later), 64-bit Intel or AMD Â· 13 languages Â
 
 | | |
 |---|---|
-| **Before an attack** | Checks [32 settings](https://dir3.app/doors/) that attackers count on: Remote Desktop, AnyDesk with a permanent password, SMB1, a firewall that is off, accounts without a password. 22 of them can be closed with one button, and most changes can be undone. |
+| **Before an attack** | Checks [32 settings](https://dir3.app/doors/) that attackers count on: Remote Desktop, AnyDesk with a permanent password, SMB1, a firewall that is off, accounts without a password. 22 of them can each be closed with one button, and most changes can be undone. |
 | | Copies documents, photos and databases as they change, including databases that are open, and keeps the old versions for 60 days or as long as you choose. |
 | | Hides a few bait files among yours. No ordinary program touches them. |
 | | Holds an unknown program that starts at a risky moment, for example while somebody is connected remotely, and asks you. |
