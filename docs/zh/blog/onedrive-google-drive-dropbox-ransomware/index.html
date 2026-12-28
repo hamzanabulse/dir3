@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>OneDrive、Google、Dropbox能防勒索软件吗</title>
 <meta name="description" content="在线存储也会同步被加密的文件。但三者都会保留旧版本一段时间：保留多久、哪种方案有、遭到攻击后先做什么。">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="OneDrive、Google、Dropbox能防勒索软件吗"><meta property="og:description" content="在线存储也会同步被加密的文件。但三者都会保留旧版本一段时间：保留多久、哪种方案有、遭到攻击后先做什么。"><meta property="og:url" content="https://dir3.app/zh/blog/onedrive-google-drive-dropbox-ransomware/"><meta property="og:image" content="https://dir3.app/cover/onedrive-google-drive-dropbox-ransomware.jpg?e6ccc7b8"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../../style.css?2ab8a2a4">
 <script src="../../../numbers.js?ca4cc722" defer></script><script src="../../../site.js?8fd5451c" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"OneDrive、Google 云端硬盘和 Dropbox 能保护您免受勒索软件侵害吗？","description":"在线存储也会同步被加密的文件。但三者都会保留旧版本一段时间：保留多久、哪种方案有、遭到攻击后先做什么。","image":"https://dir3.app/cover/onedrive-google-drive-dropbox-ransomware.jpg","datePublished":"2026-12-26T21:00:00Z","dateModified":"2026-12-26T21:00:00Z","inLanguage":"zh-Hans","author":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"publisher":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"mainEntityOfPage":"https://dir3.app/zh/blog/onedrive-google-drive-dropbox-ransomware/","isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dir3","item":"https://dir3.app/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://dir3.app/zh/blog/"},{"@type":"ListItem","position":3,"name":"OneDrive、Google 云端硬盘和 Dropbox 能保护您免受勒索软件侵害吗？","item":"https://dir3.app/zh/blog/onedrive-google-drive-dropbox-ransomware/"}]}]</script>
 <link rel="alternate" type="application/atom+xml" title="Dir3 博客：通俗讲解勒索软件防护" href="../../../zh/blog/feed.xml">
@@ -59,6 +59,7 @@
 <li><strong>查看一下文件夹清单</strong>。今天就打开在线存储的网站，看看您最怕丢失的文件是否真的在那里。</li>
 </ul>
 <p><a href="../../../zh/blog/antivirus-anti-ransomware-backup/">防病毒、防勒索软件还是备份：您需要哪个？</a></p>
+
 <p class="aside">Dir3 是我们开发的，请在阅读我们的对比时考虑到这一点。关于其他软件的说法来自其开发商自己的网页，我们于2026年12月26日查阅。我们没有测试过它们。发现错误？请写信至 <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a>。</p></div>
 <nav class="toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#table">能回到多久以前</a></li><li><a href="#good">在线存储擅长什么</a></li><li><a href="#trap">陷阱在哪里</a></li><li><a href="#after">遭到攻击后，按以下顺序处理</a></li><li><a href="#add">还应补充什么</a></li></ol></nav></div>
 </article>

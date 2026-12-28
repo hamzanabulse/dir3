@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>الخصوصية | Dir3</title>
 <meta name="description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، وماذا يحدث لعنوان بريدك، وماذا يرى صانعه من زيارتك للموقع. بلا كوكيز.">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="الخصوصية | Dir3"><meta property="og:description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، وماذا يحدث لعنوان بريدك، وماذا يرى صانعه من زيارتك للموقع. بلا كوكيز."><meta property="og:url" content="https://dir3.app/ar/privacy/"><meta property="og:image" content="https://dir3.app/og/ar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../../f/arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../style.css?2ab8a2a4">
 <script src="../../numbers.js?ca4cc722" defer></script><script src="../../site.js?8fd5451c" defer></script>
 </head><body>
 <a class="skip" href="#main">انتقل إلى النص</a>
@@ -44,7 +44,7 @@
 <p><strong>كيف نعدّ.</strong> عندما تأتي إلى الموقع من مكان آخر، وعندما تضغط زر التنزيل، يجلب متصفحك من GitHub ثلاثة ملفات حجم كل منها بايت واحد. تقول أسماؤها من أي نوع من المواقع جئت (مثل google)، وأي بلد تتبعه المنطقة الزمنية لجهازك، وأي صفحة فتحت. يعدّ GitHub كم مرة جُلب كل ملف. فيرى صانع درع مجموع المرات فقط، ولا يعرف من أنت، وترى أنت <a rel="noopener" href="https://dir3.app/ar/numbers/">المجموع نفسه</a>. الكلمة التي تدل على الموقع الذي جئت منه تنتقل في العنوان إلى الصفحة التالية من موقعنا، وتُحذف منه هناك فوراً. ولا يُجلب شيء إذا كان متصفحك يطلب عدم التتبع (Do Not Track أو Global Privacy Control). وتستطيع أيضاً <a rel="noopener" href="https://dir3.app/ar/numbers/#out">إيقاف العدّ</a> في متصفحك، فيتذكر ذلك وحده ولا شيء غيره.</p>
 <p><strong>كيف تُستعمل الصفحات.</strong> نريد أن نعرف ما الذي يصعب إيجاده أو فهمه في هذا الموقع، ولهذا نستعمل خدمة Microsoft Clarity. ما دامت الصفحة مفتوحة، ترسل الخدمة إلى مايكروسوفت ما تعرضه الصفحة، وأين تمرّر وتحرّك المؤشر وتضغط، ومن أي موقع جئت، ونوع جهازك ومتصفحك، وبلدك. يرى صانع درع ذلك على شكل إعادة عرض للزيارة، وخريطة لكل الضغطات. وما تكتبه في أي حقل يُخفى قبل إرساله. تعمل الخدمة هنا بلا كوكيز، فتحسب كل صفحة تفتحها زائراً جديداً.</p>
 <p>ترى مايكروسوفت عنوانك على الإنترنت. وتحفظ إعادات العرض 30 يوماً، وبعضها حتى تسعة أشهر، والخرائط حتى تسعة أشهر. وقد تستعمل ما يصلها لمنتجاتها وللإعلانات، كما هو مشروح في <a rel="noopener" href="https://privacy.microsoft.com/ar-sa/privacystatement">بيان الخصوصية لدى مايكروسوفت</a>.</p>
-<p>لا تعمل Clarity في الصفحة المخصصة لمن تشفّرت ملفاته قبل قليل. ولا تعمل إذا كانت المنطقة الزمنية لجهازك تتبع الاتحاد الأوروبي أو آيسلندا أو ليختنشتاين أو النرويج أو سويسرا أو بريطانيا. ولا تعمل إذا كان متصفحك يطلب عدم التتبع، أو إذا <a rel="noopener" href="https://dir3.app/ar/numbers/#out">أوقفتها</a> مع العدّ. ولا علاقة لبرنامج درع نفسه بها، ولا يرسل إليها شيئاً.</p>
+<p>لا تعمل Clarity في الصفحة المخصصة لمن تشفّرت ملفاته قبل قليل. ولا تعمل أيضاً في صفحة الأسئلة العشرة، فلا تُرسل إجاباتك فيها إلى أحد. ولا تعمل إذا كانت المنطقة الزمنية لجهازك تتبع الاتحاد الأوروبي أو آيسلندا أو ليختنشتاين أو النرويج أو سويسرا أو بريطانيا. ولا تعمل إذا كان متصفحك يطلب عدم التتبع، أو إذا <a rel="noopener" href="https://dir3.app/ar/numbers/#out">أوقفتها</a> مع العدّ. ولا علاقة لبرنامج درع نفسه بها، ولا يرسل إليها شيئاً.</p>
 <p>وتُظهر غوغل أيضاً لصانع درع في أي عمليات بحث ظهر الموقع، وكم مرة، وفي أي بلدان، ويُظهر GitHub كم مرة فُتحت صفحة المشروع. وهذه أيضاً أرقام مجموعة فقط.</p>
 <p><strong>عدد التنزيلات</strong> في الصفحة الأولى يأتي من GitHub. يسأل متصفحك GitHub عنه عندما تُفتح الصفحة، ثم كل خمس دقائق ما دمت تنظر إليها. يرى GitHub عنوانك على الإنترنت كما يراه عند فتح الصفحة نفسها.</p>
 <p><strong>الأخبار بالبريد.</strong> لا يُرسل شيء قبل أن تكتب عنوانك وتضغط الزر. عندها يسلّم متصفحك العنوان إلى شركة Hostinger التي ترسل الرسائل، وترى الشركة عندها عنوانك على الإنترنت. وهي تحفظ عنوان بريدك لنا مع يوم الاشتراك ولغة الرسائل. تصلك رسالة أولى فيها زر، ولا تدخل القائمة إلا بعد أن تضغطه. تُظهر Hostinger لصانع درع هل فُتحت الرسالة وأي رابط ضُغط فيها. لا يُستعمل العنوان إلا لهذه الرسائل، ولا يُعطى لأحد. في كل رسالة رابط لإلغاء الاشتراك. وإذا أردت حذف عنوانك فاكتب إلى <a href="mailto:info@dir3.app">info@dir3.app</a>. التفاصيل في <a rel="noopener" href="https://www.hostinger.com/legal/privacy-policy">سياسة الخصوصية لدى Hostinger</a>.</p>
@@ -62,7 +62,7 @@
 <p>28 كانون الأول (ديسمبر) 2026: صار الموقع يعدّ الزيارات والضغطات على زر التنزيل، بالطريقة المشروحة أعلاه تحت عنوان «كيف نعدّ». وصار يستعمل أيضاً Microsoft Clarity، بالطريقة المشروحة تحت عنوان «كيف تُستعمل الصفحات».</p></div></div></main>
 <footer class="end"><div class="wide">
 <ul><li><a href="../../ar/licence/">الرخصة</a></li><li><a href="../../ar/privacy/">الخصوصية</a></li><li><a href="../../ar/changes/">ما الجديد</a></li><li><a href="../../ar/press/">للصحافة</a></li><li><a href="https://github.com/hamzanabulse/dir3" rel="noopener">GitHub</a></li><li><a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a></li></ul>
-
+<ul><li><a href="../../ar/try/">هل تسبق فيروس الفدية؟</a></li><li><a href="../../ar/check/">هل جهاز عملك محمي؟</a></li><li><a href="../../ar/for/accounting/">المحلات والمكاتب</a></li><li><a href="../../ar/for/technicians/">الفنيون وشركات الصيانة</a></li><li><a href="../../ar/for/agencies/">مكاتب التصميم والتسويق</a></li><li><a href="../../ar/share/">ورقة الطوارئ ونصوص جاهزة</a></li></ul>
 <ul><li><a href="../../privacy/" lang="en" hreflang="en" dir="ltr" data-say="Read this page in English">English</a></li><li><a href="../../ar/privacy/" lang="ar" hreflang="ar" dir="rtl" data-say="اقرأ هذه الصفحة بالعربية" aria-current=true>العربية</a></li></ul>
 <p>استعمال درع مجاني، وشيفرته البرمجية غير منشورة. ‏Windows علامة تجارية لشركة مايكروسوفت. لا علاقة لدرع بمايكروسوفت ولا بالشركات الأخرى المذكورة هنا.</p>
 </div></footer>

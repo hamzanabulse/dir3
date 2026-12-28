@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>अकाउंटिंग डेटाबेस को रैंसमवेयर से कैसे बचाएँ</title>
 <meta name="description" content="बिल किस फ़ाइल में हैं, उसकी ऐसी कॉपी कैसे बनाएँ जो सच में खुले, Access और SQL Server को क्या चाहिए, और एन्क्रिप्ट हुए डेटाबेस के साथ क्या न करें।">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="अकाउंटिंग डेटाबेस को रैंसमवेयर से कैसे बचाएँ"><meta property="og:description" content="बिल किस फ़ाइल में हैं, उसकी ऐसी कॉपी कैसे बनाएँ जो सच में खुले, Access और SQL Server को क्या चाहिए, और एन्क्रिप्ट हुए डेटाबेस के साथ क्या न करें।"><meta property="og:url" content="https://dir3.app/hi/blog/accounting-database-ransomware/"><meta property="og:image" content="https://dir3.app/cover/accounting-database-ransomware.jpg?33cce20e"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../../style.css?2ab8a2a4">
 <script src="../../../numbers.js?ca4cc722" defer></script><script src="../../../site.js?8fd5451c" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"अपने अकाउंटिंग प्रोग्राम के डेटाबेस को रैंसमवेयर से कैसे बचाएँ","description":"बिल किस फ़ाइल में हैं, उसकी ऐसी कॉपी कैसे बनाएँ जो सच में खुले, Access और SQL Server को क्या चाहिए, और एन्क्रिप्ट हुए डेटाबेस के साथ क्या न करें।","image":"https://dir3.app/cover/accounting-database-ransomware.jpg","datePublished":"2026-12-26T21:00:00Z","dateModified":"2026-12-28T21:00:00Z","inLanguage":"hi","author":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"publisher":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"mainEntityOfPage":"https://dir3.app/hi/blog/accounting-database-ransomware/","isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dir3","item":"https://dir3.app/hi/"},{"@type":"ListItem","position":2,"name":"ब्लॉग","item":"https://dir3.app/hi/blog/"},{"@type":"ListItem","position":3,"name":"अपने अकाउंटिंग प्रोग्राम के डेटाबेस को रैंसमवेयर से कैसे बचाएँ","item":"https://dir3.app/hi/blog/accounting-database-ransomware/"}]}]</script>
 <link rel="alternate" type="application/atom+xml" title="Dir3 ब्लॉग: रैंसमवेयर से सुरक्षा, आसान शब्दों में" href="../../../hi/blog/feed.xml">
@@ -78,6 +78,7 @@
 <li><strong>दूसरी कॉपियाँ ढूँढें:</strong> आपके अकाउंटेंट का कंप्यूटर, कोई पुरानी USB डिस्क, कोई ईमेल जिसके साथ डेटाबेस भेजा गया हो, दुकान का पुराना सर्वर।</li>
 </ul>
 <p><a href="../../../hi/encrypted/">हमले के बाद के सारे कदम, एक-एक करके</a></p>
+
 <p class="aside">Dir3 हम बनाते हैं, इसलिए हमारी तुलनाएँ पढ़ते समय यह बात ध्यान में रखें। दूसरे प्रोग्रामों के बारे में हम जो कहते हैं, वह उन्हें बनाने वालों के अपने पेजों से है, जिन्हें 26 दिसंबर 2026 को पढ़ा गया। हमने उन्हें परखा नहीं है। कोई गलती मिली? <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a> पर लिखें।</p></div>
 <nav class="toc" aria-label="इस पेज पर"><p>इस पेज पर</p><ol><li><a href="#find">पहले फ़ाइल ढूँढें</a></li><li><a href="#copy">साधारण कॉपी बेकार क्यों हो सकती है</a></li><li><a href="#habits">चार आदतें जो दुकान बचाती हैं</a></li><li><a href="#doors">घुसने के रास्ते बंद करें</a></li><li><a href="#dir3">Dir3 डेटाबेस के साथ क्या करता है</a></li><li><a href="#late">अगर डेटाबेस पहले ही एन्क्रिप्ट हो चुका है</a></li></ol></nav></div>
 </article>

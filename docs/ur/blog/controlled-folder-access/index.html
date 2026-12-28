@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>کنٹرول شدہ فولڈر رسائی: کیسے چالو کریں، کیا یہ کافی ہے؟</title>
 <meta name="description" content="Windows 10 اور 11 میں رینسم ویئر سے بچاؤ چالو کرنا، اپنے فولڈر شامل کرنا، غلطی سے بلاک ہوئے پروگرام کو اجازت دینا، اور یہ کیا نہیں کر سکتا۔">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="کنٹرول شدہ فولڈر رسائی: کیسے چالو کریں، کیا یہ کافی ہے؟"><meta property="og:description" content="Windows 10 اور 11 میں رینسم ویئر سے بچاؤ چالو کرنا، اپنے فولڈر شامل کرنا، غلطی سے بلاک ہوئے پروگرام کو اجازت دینا، اور یہ کیا نہیں کر سکتا۔"><meta property="og:url" content="https://dir3.app/ur/blog/controlled-folder-access/"><meta property="og:image" content="https://dir3.app/cover/controlled-folder-access.jpg?b695b6c2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../../../f/arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../../style.css?2ab8a2a4">
 <script src="../../../numbers.js?ca4cc722" defer></script><script src="../../../site.js?8fd5451c" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"Windows میں کنٹرول شدہ فولڈر رسائی: کیسے چالو کریں، اور کیا یہ کافی ہے؟","description":"Windows 10 اور 11 میں رینسم ویئر سے بچاؤ چالو کرنا، اپنے فولڈر شامل کرنا، غلطی سے بلاک ہوئے پروگرام کو اجازت دینا، اور یہ کیا نہیں کر سکتا۔","image":"https://dir3.app/cover/controlled-folder-access.jpg","datePublished":"2026-12-26T21:00:00Z","dateModified":"2026-12-28T21:00:00Z","inLanguage":"ur","author":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"publisher":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"mainEntityOfPage":"https://dir3.app/ur/blog/controlled-folder-access/","isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dir3","item":"https://dir3.app/ur/"},{"@type":"ListItem","position":2,"name":"بلاگ","item":"https://dir3.app/ur/blog/"},{"@type":"ListItem","position":3,"name":"Windows میں کنٹرول شدہ فولڈر رسائی: کیسے چالو کریں، اور کیا یہ کافی ہے؟","item":"https://dir3.app/ur/blog/controlled-folder-access/"}]}]</script>
 <link rel="alternate" type="application/atom+xml" title="Dir3 بلاگ: رینسم ویئر سے بچاؤ، آسان لفظوں میں" href="../../../ur/blog/feed.xml">
@@ -59,6 +59,7 @@
 <p><strong>اگر آپ کوئی اور اینٹی وائرس استعمال کرتے ہیں</strong> تو کنٹرول شدہ فولڈر رسائی آپ کو دستیاب نہیں۔ دیکھیں کہ آپ کے اینٹی وائرس میں ایسی کوئی چیز ہے یا نہیں، اور وہ خراب فائلیں واپس لاتا ہے یا نہیں۔ <a href="../../../ur/blog/best-ransomware-protection/">دس پروگراموں کی ہماری فہرست</a> مشہور ترین پروگراموں کے بارے میں یہ بتاتی ہے۔</p>
 <p><strong>اگر آپ کچھ انسٹال نہیں کرنا چاہتے</strong> تو کنٹرول شدہ فولڈر رسائی اور ایک USB ڈسک، جسے آپ ہر کاپی کے بعد نکال لیں، اچھی شروعات ہیں۔</p>
 <p>دونوں میں سے کوئی بھی اس ڈسک کی جگہ نہیں لیتا۔ ایڈمنسٹریٹر کے حقوق رکھنے والا حملہ آور ان میں سے کسی کو بھی بند کر سکتا ہے۔</p>
+
 <p class="aside">Dir3 ہم بناتے ہیں، اس لیے ہمارے موازنے یہ بات ذہن میں رکھ کر پڑھیں۔ دوسرے پروگراموں کے بارے میں ہم جو کہتے ہیں وہ ان کے بنانے والوں کے اپنے صفحوں سے لیا گیا ہے، جو 26 دسمبر، 2026 کو پڑھے گئے۔ ہم نے انہیں آزمایا نہیں۔ کوئی غلطی ملی؟ <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a> پر لکھیں۔</p></div>
 <nav class="toc" aria-label="اس صفحے پر"><p>اس صفحے پر</p><ol><li><a href="#what">کنٹرول شدہ فولڈر رسائی کیا کرتی ہے</a></li><li><a href="#how">اسے کیسے چالو کریں</a></li><li><a href="#trouble">لوگوں کو کیا بات کھٹکتی ہے</a></li><li><a href="#table">آمنے سامنے</a></li><li><a href="#which">آپ کون سا استعمال کریں؟</a></li></ol></nav></div>
 </article>

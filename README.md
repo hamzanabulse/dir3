@@ -121,13 +121,15 @@ Because its maker has decided so. You are right to ask for more than trust. This
 
 ## For administrators
 
-Run these commands as an administrator. The first installs or updates without a window. The second removes Dir3 and keeps the saved copies. The third removes it and deletes the saved copies after seven days.
+Run these commands in PowerShell as an administrator. The first installs or updates without a window. The second removes Dir3 and keeps the saved copies. The third removes it and deletes the saved copies after seven days. Each one waits until the work is done and then shows the exit code.
 
 ```powershell
-.\Dir3Setup.exe --quiet
-& "C:\Program Files\Dir3\Dir3Remove.exe" --remove --quiet
-& "C:\Program Files\Dir3\Dir3Remove.exe" --remove --quiet --data
+(Start-Process .\Dir3Setup.exe -ArgumentList '--quiet' -Wait -PassThru).ExitCode
+(Start-Process 'C:\Program Files\Dir3\Dir3Remove.exe' -ArgumentList '--remove --quiet' -Wait -PassThru).ExitCode
+(Start-Process 'C:\Program Files\Dir3\Dir3Remove.exe' -ArgumentList '--remove --quiet --data' -Wait -PassThru).ExitCode
 ```
+
+If you call `Dir3Setup.exe` directly, PowerShell does not wait for it, and `$LASTEXITCODE` does not hold its exit code.
 
 - **A quiet installation protects from the first minute:** the desktop, the documents and the pictures of everybody who has an account on the computer, then folders with databases or many documents. The folders of somebody who signs in later for the first time follow within a quarter of an hour. The first person who opens the window of Dir3 is asked for an e-mail address, once for the whole computer. The protection does not wait for that.
 - **Every computer updates itself,** also when a password is set. If you want to decide about new versions yourself, choose “Only tell me” under “Settings”.

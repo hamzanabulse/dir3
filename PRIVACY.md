@@ -33,7 +33,7 @@ The website of Dir3 is on GitHub Pages. It sets no cookies. GitHub, which runs t
 
 Microsoft sees your internet address. It keeps the replays for 30 days, some of them for up to nine months, and the maps for up to nine months. It may also use what it receives for its own products and for advertising, as described in [Microsoft’s privacy statement](https://privacy.microsoft.com/en-us/privacystatement).
 
-Clarity does not run on the page for people whose files were just encrypted. It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
+Clarity does not run on the page for people whose files were just encrypted. It does not run on the page with the ten questions either, so your answers there are sent to nobody. It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
 
 Google also shows the maker of Dir3 which searches this website appeared in, how often and in which countries, and GitHub shows how often the project page was opened. These are totals as well.
 

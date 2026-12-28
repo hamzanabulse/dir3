@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Контролируемый доступ к папкам: как включить, хватит ли?</title>
 <meta name="description" content="Как включить защиту от шифровальщиков в Windows 10 и 11, добавить свои папки и разрешить программу, заблокированную по ошибке. И чего она не умеет.">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="Контролируемый доступ к папкам: как включить, хватит ли?"><meta property="og:description" content="Как включить защиту от шифровальщиков в Windows 10 и 11, добавить свои папки и разрешить программу, заблокированную по ошибке. И чего она не умеет."><meta property="og:url" content="https://dir3.app/ru/blog/controlled-folder-access/"><meta property="og:image" content="https://dir3.app/cover/controlled-folder-access.jpg?b695b6c2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../../style.css?2ab8a2a4">
 <script src="../../../numbers.js?ca4cc722" defer></script><script src="../../../site.js?8fd5451c" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"Контролируемый доступ к папкам в Windows: как его включить и достаточно ли его?","description":"Как включить защиту от шифровальщиков в Windows 10 и 11, добавить свои папки и разрешить программу, заблокированную по ошибке. И чего она не умеет.","image":"https://dir3.app/cover/controlled-folder-access.jpg","datePublished":"2026-12-26T21:00:00Z","dateModified":"2026-12-28T21:00:00Z","inLanguage":"ru","author":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"publisher":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"mainEntityOfPage":"https://dir3.app/ru/blog/controlled-folder-access/","isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dir3","item":"https://dir3.app/ru/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://dir3.app/ru/blog/"},{"@type":"ListItem","position":3,"name":"Контролируемый доступ к папкам в Windows: как его включить и достаточно ли его?","item":"https://dir3.app/ru/blog/controlled-folder-access/"}]}]</script>
 <link rel="alternate" type="application/atom+xml" title="Блог Dir3: защита от шифровальщиков простыми словами" href="../../../ru/blog/feed.xml">
@@ -57,6 +57,7 @@
 <p><strong>Если у вас другой антивирус,</strong> контролируемый доступ к папкам вам недоступен. Посмотрите, есть ли в вашем антивирусе что-то похожее и возвращает ли он повреждённые файлы. <a href="../../../ru/blog/best-ransomware-protection/">Наш список из десяти программ</a> отвечает на это для самых известных программ.</p>
 <p><strong>Если вы не хотите ничего устанавливать,</strong> контролируемый доступ к папкам и USB-диск, который вы отсоединяете после каждого копирования, станут хорошим началом.</p>
 <p>Ни то ни другое не заменяет этот диск. Злоумышленник с правами администратора может отключить любую из двух защит.</p>
+
 <p class="aside">Мы делаем Dir3, так что читайте наши сравнения с учётом этого. То, что мы говорим о других программах, взято со страниц их разработчиков, прочитанных 26 декабря 2026 года. Мы эти программы не проверяли. Нашли ошибку? Напишите на <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a>.</p></div>
 <nav class="toc" aria-label="На этой странице"><p>На этой странице</p><ol><li><a href="#what">Что делает контролируемый доступ к папкам</a></li><li><a href="#how">Как её включить</a></li><li><a href="#trouble">Чем она раздражает людей</a></li><li><a href="#table">Сравнение</a></li><li><a href="#which">Что из двух выбрать?</a></li></ol></nav></div>
 </article>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-Wsd1dqhpXqSdT0mZPtExdMEw5pUXeIqx0RX35kKvUdg=' https://www.clarity.ms https://scripts.clarity.ms; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com https://reach.hostinger.com https://*.clarity.ms; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>اکاؤنٹنگ ڈیٹابیس کو رینسم ویئر سے کیسے بچائیں</title>
 <meta name="description" content="آپ کے بل کس فائل میں ہیں، ایسی کاپی کیسے بنائیں جو واقعی کھلے، Access اور SQL Server کو کیا چاہیے، اور انکرپٹ ڈیٹابیس کے ساتھ کیا نہ کریں۔">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="اکاؤنٹنگ ڈیٹابیس کو رینسم ویئر سے کیسے بچائیں"><meta property="og:description" content="آپ کے بل کس فائل میں ہیں، ایسی کاپی کیسے بنائیں جو واقعی کھلے، Access اور SQL Server کو کیا چاہیے، اور انکرپٹ ڈیٹابیس کے ساتھ کیا نہ کریں۔"><meta property="og:url" content="https://dir3.app/ur/blog/accounting-database-ransomware/"><meta property="og:image" content="https://dir3.app/cover/accounting-database-ransomware.jpg?33cce20e"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../../../f/arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
-<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../../style.css?e6e91b0f">
+<script>(d=>{d.classList.add('js');addEventListener('error',e=>{/(site|office)\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../../style.css?2ab8a2a4">
 <script src="../../../numbers.js?ca4cc722" defer></script><script src="../../../site.js?8fd5451c" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"اپنے اکاؤنٹنگ پروگرام کے ڈیٹابیس کو رینسم ویئر سے کیسے بچائیں","description":"آپ کے بل کس فائل میں ہیں، ایسی کاپی کیسے بنائیں جو واقعی کھلے، Access اور SQL Server کو کیا چاہیے، اور انکرپٹ ڈیٹابیس کے ساتھ کیا نہ کریں۔","image":"https://dir3.app/cover/accounting-database-ransomware.jpg","datePublished":"2026-12-26T21:00:00Z","dateModified":"2026-12-28T21:00:00Z","inLanguage":"ur","author":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"publisher":{"@type":"Organization","name":"Dir3","url":"https://dir3.app/","logo":{"@type":"ImageObject","url":"https://dir3.app/icon-180.png"}},"mainEntityOfPage":"https://dir3.app/ur/blog/accounting-database-ransomware/","isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dir3","item":"https://dir3.app/ur/"},{"@type":"ListItem","position":2,"name":"بلاگ","item":"https://dir3.app/ur/blog/"},{"@type":"ListItem","position":3,"name":"اپنے اکاؤنٹنگ پروگرام کے ڈیٹابیس کو رینسم ویئر سے کیسے بچائیں","item":"https://dir3.app/ur/blog/accounting-database-ransomware/"}]}]</script>
 <link rel="alternate" type="application/atom+xml" title="Dir3 بلاگ: رینسم ویئر سے بچاؤ، آسان لفظوں میں" href="../../../ur/blog/feed.xml">
@@ -78,6 +78,7 @@
 <li><strong>دوسری کاپیاں ڈھونڈیں:</strong> آپ کے اکاؤنٹنٹ کا کمپیوٹر، کوئی پرانی USB ڈسک، ڈیٹابیس والی کوئی ای میل، وہ سرور جو دکان میں پہلے تھا۔</li>
 </ul>
 <p><a href="../../../ur/encrypted/">حملے کے بعد کے تمام قدم، ایک ایک کر کے</a></p>
+
 <p class="aside">Dir3 ہم بناتے ہیں، اس لیے ہمارے موازنے یہ بات ذہن میں رکھ کر پڑھیں۔ دوسرے پروگراموں کے بارے میں ہم جو کہتے ہیں وہ ان کے بنانے والوں کے اپنے صفحوں سے لیا گیا ہے، جو 26 دسمبر، 2026 کو پڑھے گئے۔ ہم نے انہیں آزمایا نہیں۔ کوئی غلطی ملی؟ <a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a> پر لکھیں۔</p></div>
 <nav class="toc" aria-label="اس صفحے پر"><p>اس صفحے پر</p><ol><li><a href="#find">پہلے فائل ڈھونڈیں</a></li><li><a href="#copy">سادہ کاپی بے کار کیوں ہو سکتی ہے</a></li><li><a href="#habits">چار عادتیں جو دکان کو بچاتی ہیں</a></li><li><a href="#doors">اندر آنے کے راستے بند کریں</a></li><li><a href="#dir3">ڈیٹابیس کے ساتھ Dir3 کیا کرتا ہے</a></li><li><a href="#late">اگر ڈیٹابیس پہلے ہی انکرپٹ ہو چکا ہے</a></li></ol></nav></div>
 </article>

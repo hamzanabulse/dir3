@@ -12,6 +12,15 @@ Dir3 is free at home and at work. It asks for an e-mail address at the first sta
 - [Files encrypted by ransomware: what to do first](https://dir3.app/encrypted/): What to pull out, what to leave alone, what never to delete, and where to look for a free key. Step by step, without buying anything.
 - [Dir3 for the press](https://dir3.app/press/): facts, limits, pictures and films
 
+## For a shop, a technician, an agency
+
+- [Can you beat ransomware? A 30-second game | Dir3](https://dir3.app/try/): Customers are waiting, and suddenly a program starts scrambling the shop’s files. How many can you save? A browser game. Nothing happens to your computer.
+- [Is your work computer ready for ransomware? Ten questions | Dir3](https://dir3.app/check/): Ten questions in two minutes, a score out of 100, and what to do first. No sign-up, and your answers never leave the page.
+- [Free ransomware protection for shops and small offices | Dir3](https://dir3.app/for/accounting/): Invoices, debts and stock sit in one file. Dir3 copies it while it is open, freezes a program that starts scrambling it, and brings the file back. Free at work.
+- [Dir3 for technicians: free ransomware protection to install](https://dir3.app/for/technicians/): Install free ransomware protection for your customers and charge for your work. 32 open doors checked, alerts to your phone, one command to install.
+- [Ransomware protection for design and marketing agencies | Dir3](https://dir3.app/for/agencies/): Logos, campaigns and websites of dozens of clients on a few computers. Dir3 keeps older versions and freezes a program that scrambles files. Free of charge.
+- [Ransomware emergency sheet (free PDF) and ready messages | Dir3](https://dir3.app/share/): A ransomware emergency sheet to pin up beside the computer, messages to copy and pictures to post. Free, no sign-up.
+
 ## Blog
 
 - [The 10 best ransomware protection programs for Windows, compared](https://dir3.app/blog/best-ransomware-protection/): Ten programs against ransomware for Windows 10 and 11, six of them free: what each one really does, whether it brings damaged files back, and what it costs.
