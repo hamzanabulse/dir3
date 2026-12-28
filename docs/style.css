@@ -106,7 +106,12 @@ img { display: block; max-width: 100%; height: auto }
 .count span { padding-inline-start: 14px; border-inline-start: 1px solid var(--night-line) }
 [data-count] { font-variant-numeric: tabular-nums }
 .phone { display: none; margin-top: 22px; font-weight: 700 }
+.phone .mono { white-space: nowrap; font-weight: 400; padding-inline-start: .3em }
 @media (hover: none) and (pointer: coarse) { .phone { display: block } }
+.send { font: inherit; font-weight: 700; line-height: 1.5; border: 0; cursor: pointer }
+html:not(.away) .send { display: none }
+.card .send { width: 100% }
+.away :is(.button[href$=".exe"], .offer a.button, .offer .mind) { display: none }
 .go-on { position: absolute; bottom: 26px; inset-inline-start: 0; display: flex; align-items: center; gap: 12px; color: #9db0d3; font-size: .95em }
 .go-on::before { content: ""; width: 1px; height: 30px; background: linear-gradient(#a4d4ff, #a4d4ff) no-repeat 0 0 / 1px 12px, rgb(140 175 235 / .3) }
 @media (prefers-reduced-motion: no-preference) { .go-on::before { animation: drip 1.9s cubic-bezier(.6, 0, .3, 1) infinite } @keyframes drip { from { background-position: 0 -14px, 0 0 } to { background-position: 0 32px, 0 0 } } }
@@ -304,6 +309,8 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .offer .wide > p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px }
 .offer .button { background: #fff; color: #0b2350 }
 .offer .see { color: inherit }
+.offer .mind { margin-top: 12px; font-size: .95em; color: var(--deep-soft) }
+.offer .mind a { color: inherit }
 .next h2 { font-size: 1.6rem }
 .also { margin-top: 72px; border-top: 1px solid var(--line) }
 .page .also h2 { margin-top: 40px }
@@ -454,4 +461,30 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 @media (min-aspect-ratio: 1/1) { .hero .say { max-width: min(25.6em, 43vw) } .show .facts { max-width: min(33em, 44vw) } .panel p { max-width: min(26em, 37vw) } }
 @media (max-height: 560px) and (min-aspect-ratio: 1/1) { .hero h1 { font-size: 1.9rem } .hero .say, .show .facts, .panel p { max-width: 44vw } .panel { top: calc(var(--bar) + 16px) } .hud { display: none } .go-on { display: none } }
 @media (min-width: 1900px) and (min-height: 900px) { html { font-size: 112.5% } .wide { width: min(1260px, 100% - 2 * var(--gap)) } .alarm .wide, .top .wide, .show .wide, .end .wide { width: min(1480px, 100% - 2 * var(--gap)) } .acts { --w: min(1480px, 100vw - 2 * var(--gap)) } .hero h1 { font-size: 4.5rem } }
+/* the page with the numbers: two measures, always in the same two colours, with their names above the columns */
+.numbers { max-width: 46em; --a: #1b66e3; --b: #c2560b }
+@media (prefers-color-scheme: dark) { .numbers { --a: #3b93fb; --b: #d9772b } }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin-top: 30px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden }
+.tiles div { background: var(--page); padding: 16px 18px 14px }
+.tiles dt { color: var(--soft); font-size: .92rem; line-height: 1.4 }
+.tiles dd { margin: 6px 0 0 }
+.tiles b { display: block; font-size: 2.4rem; line-height: 1.15 }
+.tiles small { color: var(--soft); font-size: .85rem }
+.ranks { width: 100%; border-collapse: collapse; margin-top: 14px }
+.ranks :is(th, td) { padding: 9px 0; border-bottom: 1px solid var(--line); text-align: start; font-weight: 400; line-height: 1.4; vertical-align: top }
+.ranks :is(td, thead th + th) { text-align: end; white-space: nowrap; padding-inline-start: 18px }
+.ranks td { font-variant-numeric: tabular-nums }
+.ranks thead th { color: var(--soft); font-size: .88rem }
+@media (max-width: 420px) { .ranks thead th + th { white-space: normal } }
+.ranks thead th + th::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-inline-end: 6px; background: var(--a) }
+.ranks thead th + th + th::before { background: var(--b) }
+.ranks tbody th { width: 100% }
+.ranks i { display: block; height: 6px; min-width: 2px; margin-top: 6px; border-start-end-radius: 4px; border-end-end-radius: 4px; background: var(--a) }
+.ranks i + i { margin-top: 2px; background: var(--b) }
+.ranks i[hidden], .ranks.plain thead th::before { display: none }
+.numbers .out { font: 700 .95rem/1.5 var(--text); color: var(--blue); background: none; border: 1px solid currentColor; border-radius: 6px; padding: 5px 16px; margin-top: 14px; cursor: pointer }
+.numbers .out:hover { background: var(--blue); color: var(--blue-ink) }
+.numbers .soft { color: var(--soft); margin-top: 10px }
+@media (max-width: 620px) { .tiles { grid-template-columns: minmax(0, 1fr) } .tiles div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 16px } .tiles dd { margin: 0; text-align: end } .tiles b { font-size: 1.9rem } }
+
 @media print { .top nav, .menu, .langs, .sky, .copy, .alarm { display: none } .show, .last, .band, .end { background: none; color: inherit } .step, .step .wide, .last .wide { min-height: 0; display: block } section, .page { padding-block: 18px } }

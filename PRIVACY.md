@@ -2,7 +2,7 @@
 
 Last changed: 27 December 2026
 
-**In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it, and no statistics except two numbers that everybody can see: how often the version file was read, and how often the setup file was downloaded. There is no account.
+**In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it. All that the maker can see is a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). There is no account.
 
 ## The program
 
@@ -19,7 +19,11 @@ Last changed: 27 December 2026
 
 ## The website
 
-The website of Dir3 is on GitHub Pages. It sets no cookies and counts no visitors. GitHub, which runs the servers, stores the internet addresses of visitors for security. The download comes from GitHub as well. More about this: [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+The website of Dir3 is on GitHub Pages. It sets no cookies. GitHub, which runs the servers, stores the internet addresses of visitors for security. The download comes from GitHub as well. More about this: [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+**How we count.** When you come to the website from somewhere else, and when you press the download button, your browser fetches three files of one byte each from GitHub. Their names say what kind of site you came from (for example “google”), which country the time zone of your computer belongs to, and which page you opened. GitHub counts how often each file is fetched. So the maker of Dir3 sees totals and never who you are, and [you see the same totals](https://dir3.app/numbers/). The word for the site you came from goes along in the address to the next page of our website and is taken out there at once. Nothing is fetched when your browser asks not to be tracked (Do Not Track or Global Privacy Control). You can also [switch the counting off](https://dir3.app/numbers/#out) for your browser. It then remembers that, and nothing else.
+
+Google also shows the maker of Dir3 which searches this website appeared in, how often and in which countries, and GitHub shows how often the project page was opened. These are totals as well.
 
 **The number of downloads** on the first page comes from GitHub. Your browser asks GitHub for it when the page opens, and again every five minutes while you look at it. GitHub sees your internet address, as it does for the page itself.
 
@@ -45,3 +49,5 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 ## Changes
 
 If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
+
+28 December 2026: the website counts visits and presses on the download button, in the way described above under “How we count”.

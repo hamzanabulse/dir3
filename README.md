@@ -91,7 +91,7 @@ Get-FileHash .\Dir3Setup.exe
 
 This shows that the download is complete and is the file of this release. It does not show who made it. Only a signature could, and Dir3 has none yet.
 
-When you open the file, a blue window may say that Windows protected your PC, because Windows does not know the file yet. If the hash is right, choose “More info”, then “Run anyway”. If it is different, delete the file and [report it](https://github.com/hamzanabulse/dir3/issues/new/choose).
+When you open the file, a blue window may say that Windows protected your PC, because Windows does not know the file yet. If the hash is right, choose “More info”, then “Run anyway”. Windows then asks whether an app from an unknown publisher may make changes to your device: choose “Yes”. If the hash is different, delete the file and [report it](https://github.com/hamzanabulse/dir3/issues/new/choose).
 
 If your antivirus complains about Dir3, leave it switched on and [tell us](https://github.com/hamzanabulse/dir3/issues/new/choose) its name and what it said. We report the mistake to its maker. Some of them took version 1.0.0 for something harmful, because Dir3 knows the names and commands that attackers use. What the engines say about a file can be read by its hash on [VirusTotal](https://www.virustotal.com/). [How to tell a false alarm from a real one](https://dir3.app/blog/wacatac-false-positive/).
 

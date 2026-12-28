@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo='; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self' 'sha256-B+QNg6aInbeCCAt8CUxBmwO3bMyP+4juvzzzMlI/cGo='; font-src 'self'; connect-src https://github.com https://*.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>الخصوصية | Dir3</title>
-<meta name="description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، والرقمان اللذان يراهما صانعه. لا حساب، ولا إحصاءات عنك.">
+<meta name="description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، والأرقام القليلة التي يراها صانعه. لا حساب، ولا كوكيز، ولا شيء عنك أنت.">
 <link rel="canonical" href="https://dir3.app/ar/privacy/"><link rel="alternate" hreflang="en" href="https://dir3.app/privacy/"><link rel="alternate" hreflang="ar" href="https://dir3.app/ar/privacy/"><link rel="alternate" hreflang="x-default" href="https://dir3.app/privacy/">
 <link rel="icon" href="../../favicon.ico" sizes="any"><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-180.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="الخصوصية | Dir3"><meta property="og:description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، والرقمان اللذان يراهما صانعه. لا حساب، ولا إحصاءات عنك."><meta property="og:url" content="https://dir3.app/ar/privacy/"><meta property="og:image" content="https://dir3.app/og/ar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dir3"><meta property="og:title" content="الخصوصية | Dir3"><meta property="og:description" content="ماذا يحفظ درع على جهازك، وبماذا يتصل، والأرقام القليلة التي يراها صانعه. لا حساب، ولا كوكيز، ولا شيء عنك أنت."><meta property="og:url" content="https://dir3.app/ar/privacy/"><meta property="og:image" content="https://dir3.app/og/ar.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../../f/arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
 <script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../../style.css?c44ec600">
-<script src="../../site.js?6006107c" defer></script>
+<link rel="stylesheet" href="../../style.css?53d53e03">
+<script src="../../numbers.js?4b7182f2" defer></script><script src="../../site.js?8fd5451c" defer></script>
 </head><body>
 <a class="skip" href="#main">انتقل إلى النص</a>
 <div class="alarm"><div class="wide"><p><b>هل تشفّرت ملفاتك؟</b> <a href="../../ar/encrypted/">افعل هذا أولاً</a>.</p></div></div><header class="top"><div class="wide">
@@ -25,7 +25,7 @@
 </div></header>
 <main id="main"><div class="wide page"><div class="prose"><h1>الخصوصية</h1>
 <p>آخر تعديل: 27 ديسمبر 2026</p>
-<p><strong>باختصار:</strong> يعمل درع على جهازك. لا يصل منه إلى صانعه أي ملف أو بيانات حساب، ولا أي إحصاء سوى رقمين يراهما الجميع: كم مرة قُرئ ملف الإصدار، وكم مرة نُزّل ملف التثبيت. ولا يوجد حساب أصلاً.</p>
+<p><strong>باختصار:</strong> يعمل درع على جهازك. لا يصل منه إلى صانعه أي ملف أو بيانات حساب. كل ما يراه صانعه بضعة أرقام، مثل عدد مرات تنزيل ملف التثبيت، وترى أنت <a rel="noopener" href="https://dir3.app/ar/numbers/">الأرقام نفسها</a>. ولا يوجد حساب أصلاً.</p>
 <h2>البرنامج</h2>
 <p><strong>ما يبقى على جهازك.</strong> نسخ ملفاتك والإعدادات والسجل والحوادث موجودة في <code dir="ltr">C:\ProgramData\Dir3</code>. وعندما يجمّد درع برنامجاً، يحفظ أيضاً صورة عن ذاكرة ذلك البرنامج لفحصها لاحقاً. قد يكون في هذه الصورة كلمات سر. هي محفوظة مشفّرة، ولا تُفتح إلا على هذا الجهاز، ولا تخرج منه إلا إذا حفظت أنت الحادثة لتعطيها لخبير.</p>
 <p><strong>الاتصال الوحيد الذي يعمل من البداية.</strong> مرة في اليوم، لكل شخص سجّل دخوله إلى ويندوز، يقرأ درع رقم أحدث إصدار من ملف صغير على GitHub. وإذا تعذّر الوصول إلى GitHub يحاول من جديد بعد ثلاث ساعات. لا يذكر الطلب شيئاً عنك أو عن جهازك. يرى GitHub عنوانك على الإنترنت كأي موقع، ويعدّ كم مرة قُرئ الملف. أما العناوين فلا يراها غير GitHub. تستطيع إيقاف ذلك من الإعدادات.</p>
@@ -37,7 +37,9 @@
 <li><strong>مجموعة أجهزتك</strong> تتبادل رسائل قصيرة مشفّرة داخل شبكتك. وإذا سكت أحد الأجهزة، تتأكد الأجهزة الأخرى هل هو ما زال مشغّلاً.</li>
 </ul>
 <h2>الموقع</h2>
-<p>موقع درع موجود على GitHub Pages. لا يضع ملفات كوكيز، ولا يعدّ الزوار. تحفظ شركة GitHub، صاحبة الخوادم، عناوين الزوار على الإنترنت لأسباب أمنية. والتنزيل أيضاً يأتي من GitHub. التفاصيل في <a rel="noopener" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان الخصوصية لدى GitHub</a>.</p>
+<p>موقع درع موجود على GitHub Pages. لا يضع ملفات كوكيز. تحفظ شركة GitHub، صاحبة الخوادم، عناوين الزوار على الإنترنت لأسباب أمنية. والتنزيل أيضاً يأتي من GitHub. التفاصيل في <a rel="noopener" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان الخصوصية لدى GitHub</a>.</p>
+<p><strong>كيف نعدّ.</strong> عندما تأتي إلى الموقع من مكان آخر، وعندما تضغط زر التنزيل، يجلب متصفحك من GitHub ثلاثة ملفات حجم كل منها بايت واحد. تقول أسماؤها من أي نوع من المواقع جئت (مثل google)، وأي بلد تتبعه المنطقة الزمنية لجهازك، وأي صفحة فتحت. يعدّ GitHub كم مرة جُلب كل ملف. فيرى صانع درع مجموع المرات فقط، ولا يعرف من أنت، وترى أنت <a rel="noopener" href="https://dir3.app/ar/numbers/">المجموع نفسه</a>. الكلمة التي تدل على الموقع الذي جئت منه تنتقل في العنوان إلى الصفحة التالية من موقعنا، وتُحذف منه هناك فوراً. ولا يُجلب شيء إذا كان متصفحك يطلب عدم التتبع (Do Not Track أو Global Privacy Control). وتستطيع أيضاً <a rel="noopener" href="https://dir3.app/ar/numbers/#out">إيقاف العدّ</a> في متصفحك، فيتذكر ذلك وحده ولا شيء غيره.</p>
+<p>وتُظهر غوغل أيضاً لصانع درع في أي عمليات بحث ظهر الموقع، وكم مرة، وفي أي بلدان، ويُظهر GitHub كم مرة فُتحت صفحة المشروع. وهذه أيضاً أرقام مجموعة فقط.</p>
 <p><strong>عدد التنزيلات</strong> في الصفحة الأولى يأتي من GitHub. يسأل متصفحك GitHub عنه عندما تُفتح الصفحة، ثم كل خمس دقائق ما دمت تنظر إليها. يرى GitHub عنوانك على الإنترنت كما يراه عند فتح الصفحة نفسها.</p>
 <p><strong>الأخبار بالبريد.</strong> لا يُرسل شيء قبل أن تكتب عنوانك وتضغط الزر. عندها يسلّم متصفحك العنوان إلى شركة Hostinger التي ترسل الرسائل، فتحفظه لنا مع يوم الاشتراك ولغة الرسائل. تصلك رسالة أولى فيها زر، ولا تدخل القائمة إلا بعد أن تضغطه. تُظهر Hostinger لصانع درع هل فُتحت الرسالة وأي رابط ضُغط فيها. لا يُستعمل العنوان إلا لهذه الرسائل، ولا يُعطى لأحد. في كل رسالة رابط لإلغاء الاشتراك. وإذا أردت حذف عنوانك فاكتب إلى <a href="mailto:info@dir3.app">info@dir3.app</a>. التفاصيل في <a rel="noopener" href="https://www.hostinger.com/legal/privacy-policy">سياسة الخصوصية لدى Hostinger</a>.</p>
 <h2>من المسؤول</h2>
@@ -49,7 +51,8 @@
 <h2>الدعم المالي</h2>
 <p>إذا أرسلت شيئاً عبر Binance Pay فإن بايننس تُظهر لصانع درع اسمك المستعار هناك والمبلغ. لا يُستعمل ذلك في أي شيء.</p>
 <h2>التعديلات</h2>
-<p>إذا تغيّر شيء هنا فستجده في صفحة <a href="../../ar/changes/">ما الجديد</a> مع الإصدار الذي غيّره.</p></div></div></main>
+<p>إذا تغيّر شيء هنا فستجده في صفحة <a href="../../ar/changes/">ما الجديد</a> مع الإصدار الذي غيّره.</p>
+<p>28 كانون الأول (ديسمبر) 2026: صار الموقع يعدّ الزيارات والضغطات على زر التنزيل، بالطريقة المشروحة أعلاه تحت عنوان «كيف نعدّ».</p></div></div></main>
 <footer class="end"><div class="wide">
 <ul><li><a href="../../ar/licence/">الرخصة</a></li><li><a href="../../ar/privacy/">الخصوصية</a></li><li><a href="../../ar/changes/">ما الجديد</a></li><li><a href="../../ar/press/">للصحافة</a></li><li><a href="https://github.com/hamzanabulse/dir3" rel="noopener">GitHub</a></li><li><a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a></li></ul>
 <ul><li><a href="../../privacy/" lang="en" hreflang="en" dir="ltr" data-say="Read this page in English">English</a></li><li><a href="../../ar/privacy/" lang="ar" hreflang="ar" dir="rtl" data-say="اقرأ هذه الصفحة بالعربية" aria-current=true>العربية</a></li></ul>

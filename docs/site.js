@@ -1,5 +1,5 @@
 // The small things of the site: the menu on phones, the pictures and doors that follow the reader, the button that copies a number, a line for readers whose language exists here, the number of downloads, the sign-up to the letters.
-// Nothing is stored. The first page asks GitHub how often the setup was downloaded; an address is sent only when somebody presses the button for the letters.
+// Nothing is stored here. The first page asks GitHub how often the setup was downloaded; an address is sent only when somebody presses the button for the letters. The counting stands in numbers.js.
 (() => {
   const all = document.documentElement; all.classList.add('js');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -29,6 +29,22 @@
     for (const x of doors) { const a = x.firstElementChild; a.addEventListener('pointerenter', () => { which.textContent = a.title; }); }
     acts.querySelector('.doors').addEventListener('pointerleave', () => { which.textContent = ''; });
   }
+
+  // on a phone the button sends the address of this page to the computer; a tablet with Windows can use the program itself
+  if (matchMedia('(hover: none) and (pointer: coarse)').matches && !/windows/i.test(navigator.userAgent)) {
+    all.classList.add('away'); const url = location.origin + location.pathname;
+    for (const b of document.querySelectorAll('.send')) {
+      const words = b.textContent;
+      b.addEventListener('click', async () => {
+        if (navigator.share) try { await navigator.share({ title: document.title, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+        try { await navigator.clipboard.writeText(url); b.textContent = b.dataset.done; setTimeout(() => { b.textContent = words; }, 2000); } catch { }
+      });
+    }
+  }
+
+  // the download runs, and the page goes to the steps: the browser may hold the file back, and there it stands what to do
+  const steps = document.getElementById('get');
+  if (steps) for (const a of document.querySelectorAll('a[href$="/Dir3Setup.exe"]')) if (!steps.contains(a)) a.addEventListener('click', () => setTimeout(() => steps.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }), 400));
 
   for (const b of document.querySelectorAll('[data-copy]')) {
     if (!navigator.clipboard) continue;
