@@ -1,8 +1,8 @@
 # Privacy
 
-Last changed: 27 December 2026
+Last changed: 28 December 2026
 
-**In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it. All that the maker can see is a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). There is no account.
+**In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it. The maker sees a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). On the website, Microsoft Clarity also shows the maker how the pages are used. There is no account.
 
 ## The program
 
@@ -22,6 +22,12 @@ Last changed: 27 December 2026
 The website of Dir3 is on GitHub Pages. It sets no cookies. GitHub, which runs the servers, stores the internet addresses of visitors for security. The download comes from GitHub as well. More about this: [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 **How we count.** When you come to the website from somewhere else, and when you press the download button, your browser fetches three files of one byte each from GitHub. Their names say what kind of site you came from (for example “google”), which country the time zone of your computer belongs to, and which page you opened. GitHub counts how often each file is fetched. So the maker of Dir3 sees totals and never who you are, and [you see the same totals](https://dir3.app/numbers/). The word for the site you came from goes along in the address to the next page of our website and is taken out there at once. Nothing is fetched when your browser asks not to be tracked (Do Not Track or Global Privacy Control). You can also [switch the counting off](https://dir3.app/numbers/#out) for your browser. It then remembers that, and nothing else.
+
+**How the pages are used.** We want to see what is hard to find or to understand on this website. For that we use Microsoft Clarity. While a page is open, Clarity sends to Microsoft what the page shows, where you scroll, move the pointer and press, which site you came from, and which device, browser and country you use. The maker of Dir3 sees this as a replay of the visit and as a map of all presses. What you type into a field is hidden before it is sent. Clarity runs here without cookies, so it takes every page you open for a new visitor.
+
+Microsoft sees your internet address. It keeps the replays for 30 days, some of them for up to nine months, and the maps for up to nine months. It may also use what it receives for its own products and for advertising, as described in [Microsoft’s privacy statement](https://privacy.microsoft.com/en-us/privacystatement).
+
+Clarity does not run on the page for people whose files were just encrypted. It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
 
 Google also shows the maker of Dir3 which searches this website appeared in, how often and in which countries, and GitHub shows how often the project page was opened. These are totals as well.
 
@@ -50,4 +56,4 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 
 If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
 
-28 December 2026: the website counts visits and presses on the download button, in the way described above under “How we count”.
+28 December 2026: the website counts visits and presses on the download button, in the way described above under “How we count”. It also uses Microsoft Clarity, in the way described under “How the pages are used”.

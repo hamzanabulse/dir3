@@ -1,11 +1,14 @@
-// All the counting of dir3.app. It is short on purpose, so that everybody can read it.
+// All that dir3.app learns about a visit. It is short on purpose, so that everybody can read it. In plain words: https://dir3.app/privacy/
 //
-// When you come here from somewhere else, and when you press the download button, your browser fetches three files of one byte each from
+// 1. The counting. When you come here from somewhere else, and when you press the download button, your browser fetches three files of one byte each from
 // github.com/hamzanabulse/dir3-count. Their names say: what kind of site you came from, which country your time zone belongs to, and which page this is.
-// GitHub counts how often each file is fetched. That is all we learn: how many, never who. Everybody can see the numbers: https://dir3.app/numbers/
-//
+// GitHub counts how often each file is fetched. That tells us how many, never who. Everybody can see the numbers: https://dir3.app/numbers/
 // No cookie, no number of your own, nothing that could recognise you again. The word for the site you came from goes along to the next page in the address
-// and is taken out there at once. Nothing is fetched when your browser asks not to be tracked, or when you have switched the counting off on that page.
+// and is taken out there at once.
+//
+// 2. Microsoft Clarity, at the end of this file. It shows us how a page is used: where people scroll and press.
+//
+// Nothing of either when your browser asks not to be tracked, or when you have switched it off on the page with the numbers.
 (() => {
   const SITES = {
     gemini: /^gemini\.google\./, google: /(^|\.)google(\.|$)/, bing: /(^|\.)bing\.com$/, copilot: /^copilot\./, duckduckgo: /duckduckgo/, yandex: /(^|\.)(yandex|ya)\./, yahoo: /(^|\.)yahoo\./, ecosia: /(^|\.)ecosia\.org$/, brave: /(^|\.)brave\.com$/, baidu: /(^|\.)baidu\.com$/,
@@ -43,4 +46,14 @@
 
   let pressed = false;
   addEventListener('click', e => { if (!pressed && e.target.closest?.('a[href$="/Dir3Setup.exe"]')) { pressed = true; tell('go'); } }, true);
+
+  // Microsoft Clarity. Not where people have to be asked first (the European Union, Iceland, Liechtenstein, Norway, Switzerland, the United Kingdom), not where we
+  // do not know the country, and not on the page for people whose files were just encrypted.
+  if ('XX AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LT LU LV MT NL NO PL PT RE RO SE SI SK'.split(' ').includes(land) || way[0] === 'encrypted') return;
+  // Without cookies: Clarity starts in the way it offers for that, its script is fetched without one, and what is typed into a form stays hidden.
+  const clarity = window.clarity = function (what, how) { if (what === 'start') how.track = false; (clarity.q ??= []).push(arguments); };
+  clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+  for (const f of document.forms) f.dataset.clarityMask = 'true';
+  const load = () => { const s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous'; s.src = 'https://www.clarity.ms/tag/1009m0qjzll'; document.head.append(s); };
+  document.readyState === 'complete' ? load() : addEventListener('load', load);
 })();
