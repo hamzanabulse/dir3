@@ -23,7 +23,7 @@ Windows 11 and Windows 10 (1809 or later), 64-bit Intel or AMD · 13 languages �
 - **It is new.** One person makes it, and no independent laboratory has tested it yet.
 - **It is not signed with a certificate yet,** so your browser and Windows may show a warning. [Check the file first](#check-your-download). If Smart App Control is switched on in your Windows 11, it blocks Dir3 completely. Do not switch it off for Dir3.
 - **It is closed source.** This repository holds the releases and the documents. The “Source code” archives that GitHub adds to every release contain only these documents.
-- **Nothing is protected until you choose your folders.** Dir3 asks for them when you open it for the first time.
+- **It asks for your e-mail address** when you open it for the first time, and for nothing else. Here is [what happens with the address](#what-leaves-your-computer). The protection does not wait for it: it begins with the installation.
 
 ## What it does not do
 
@@ -37,6 +37,7 @@ Windows 11 and Windows 10 (1809 or later), 64-bit Intel or AMD · 13 languages �
 
 | | |
 |---|---|
+| **From the first minute** | Protects the desktop, the documents and the pictures of everybody who has an account on the computer, then looks for folders with databases or many documents. The folders of somebody who signs in later for the first time are added within a quarter of an hour. You add what is missing and take out what you do not want. |
 | **Before an attack** | Checks [32 settings](https://dir3.app/doors/) that attackers count on: Remote Desktop, AnyDesk with a permanent password, SMB1, a firewall that is off, accounts without a password. 22 of them can each be closed with one button, and most changes can be undone. |
 | | Copies documents, photos and databases as they change, including databases that are open, and keeps the old versions for 60 days or as long as you choose. |
 | | Hides a few bait files among yours. No ordinary program touches them. |
@@ -54,10 +55,10 @@ How it notices an attack, in short: it follows file changes and new programs thr
 | What | Where |
 |---|---|
 | Program | `C:\Program Files\Dir3`, about 166 MB |
-| Saved copies, settings, log | `C:\ProgramData\Dir3`, at most 100 GB unless you change it. Copies are compressed and encrypted (AES-256-GCM), and ordinary programs cannot open the folder. When the disk has less than 10 GB free (a small disk: less than a twentieth), Dir3 makes no new copies, tells you, and keeps watching. You can move the copies to another disk inside the computer. |
+| Saved copies, settings, log | `C:\ProgramData\Dir3`. The size limit is 100 GB unless you change it. While more than a fifth of the disk, or more than 200 GB, is free, the copies may go beyond it, so that every file gets one. Otherwise files that have no copy yet get none once the limit is reached, or once less than 20 GB is free (a small disk: a tenth), small files a little later. The window says how many have none. Copies are compressed and encrypted (AES-256-GCM), and ordinary programs cannot open the folder. When the disk has less than 10 GB free (a small disk: less than a twentieth), Dir3 makes no new copies at all, tells you, and keeps watching. You can move the copies to another disk inside the computer. |
 | Other folders | `%LOCALAPPDATA%\Dir3` for each user (log, size and place of the window), `C:\Windows\Logs\Dir3` (log of the setup), and after an attack a folder “Dir3 Quarantine” on the disk where scrambled files were put aside |
 | Service | `Dir3Guard`, shown as “Dir3 Ransomware Guard”. It starts with Windows, in safe mode too, and runs as SYSTEM, because it has to see and suspend any program. It cannot be stopped from the list of services, so that an attacker cannot simply switch it off. You can pause Dir3 in its window, for up to eight hours, and remove it in the Windows settings. |
-| Scheduled tasks | “Dir3 Watchdog” checks one minute after Windows starts, and then every five minutes, that the service is running. It starts the service again, and puts it back if it was removed. “Dir3 Cleanup” exists only after a removal, if you asked for the saved copies to be deleted: it deletes `C:\ProgramData\Dir3` after seven days. Copies that you moved to another disk are not deleted. The setup names their folder. |
+| Scheduled tasks | “Dir3 Watchdog” checks one minute after Windows starts, and then every five minutes, that the service is running. It starts the service again, and puts it back if it was removed. “Dir3 Update” exists only while Dir3 updates itself: it starts the setup, and starts it again if the computer was switched off in the middle. “Dir3 Cleanup” exists only after a removal, if you asked for the saved copies to be deleted: it deletes `C:\ProgramData\Dir3` after seven days. Copies that you moved to another disk are not deleted. The setup names their folder. |
 | Menus and icons | An icon beside the clock, an entry in the start menu, a shortcut on the desktop unless you untick it, and one entry in the right-click menu of files and folders |
 | Registry | `HKLM\SOFTWARE\Dir3`, the entry in the list of installed programs, a start entry under `Run` for the icon, the service with two entries under `SafeBoot`, and the right-click entry. Entries that would keep Dir3’s own programs from starting (`Image File Execution Options`, `SilentProcessExit`) are deleted. |
 | Your folders | A few hidden bait files in the folders you protect. You can remove them on the page “Protected folders”. |
@@ -68,18 +69,27 @@ While Dir3 makes copies of open databases it also makes shadow copies of its own
 
 ## What leaves your computer
 
-Nothing goes to the maker of Dir3. There is no account, no advertising and no statistics. These are all the connections Dir3 can make:
+One thing goes to the maker of Dir3: the e-mail address you enter at the first start. There is no advertising, and there are no statistics. These are all the connections Dir3 can make:
 
 | What | When | Where to | What is in it |
 |---|---|---|---|
-| Newest version | Once a day for each person who is signed in, and again after three hours if GitHub cannot be reached. Can be switched off in the settings. | `version.txt` of the newest release in this repository | A plain HTTPS request for the file, made by the window program of the signed-in user, not by the service, with the proxy settings of that user. GitHub sees your internet address. |
+| Your e-mail address | When you enter it at the first start, or change it in the settings | Hostinger (`reach.hostinger.com`), the company that sends our letters | The address and nothing else. Hostinger sees your internet address. The first letter asks you to confirm with the button “Confirm your email”. If you do not, no other letter follows, and Dir3 works all the same. |
+| New versions | Once a day, and again after three hours if GitHub cannot be reached. In the settings you can choose that Dir3 only tells you about new versions, or never asks. | The newest release in this repository: `update.txt` (or `version.txt` if that cannot be read), and `Dir3Update.exe` when there is a newer version | Plain HTTPS requests for these files, made by the service. If the service has not reached GitHub for three days, the window of Dir3 asks for `update.txt` itself, once a day. The requests say nothing about you or your computer. GitHub sees your internet address. |
 | Phone alerts | Off until you switch them on | ntfy, Telegram or an address of your own | The computer’s name and what happened |
 | Sign of life | Off until you switch it on | The address you enter, every ten minutes | A plain request that names the program (`Dir3/1.0`) and nothing else, so that the service there can warn you when it stops |
 | Outside copy | Off until you add one | A disk, another computer or S3 storage of your choice | Your files, encrypted before they leave. Only your recovery code opens them on another computer. |
 | Group of your computers | Off until you make one | Your own network, UDP port 47653 (multicast 239.255.77.3, the broadcast address and the known members) | Short encrypted messages, such as “this program is attacking me”. When a member goes quiet, the others also try to connect to its TCP ports 445, 135, 139 and 3389 and send an ARP request, only to see whether it is switched on. No data goes there. |
 | Name look-up | When an attack comes from another computer in your network, or goes to one | The name server or the computers of your network, through Windows | The name of that computer |
 
-Dir3 never downloads or installs a new version by itself. It only tells you that there is one.
+## How it updates itself
+
+- **Only what we have signed.** `update.txt` names the newest version and the size and SHA-256 hash of its setup. The text carries a signature (ECDSA P-256), and Dir3 believes it only if the signature fits the public key that is built into the program. The private key was made in the security chip of the maker’s computer and cannot be copied out of it. Somebody who got into this GitHub account could keep a new version from you, but could not give you a false one. Dir3 never goes back to an older version.
+- **When nobody is using the computer.** Everybody who is signed in has locked the computer or has not touched it for ten minutes, no game is running, and no alarm is waiting for your answer. The first ten minutes after Windows has started never count as such a moment. Not all computers begin at once: within two days each one has its turn, so that a bad version can be taken back in time. If no such moment comes for three more days, Dir3 also updates itself while somebody is working, for a few seconds and without a window. A version that closes a security hole or repairs a serious fault does not wait for its turn, and after two hours it also comes while somebody is working. You can also press “Update now”.
+- **On a metered connection** (so marked in the settings of Windows) it downloads nothing by itself. You get one notification, and “Update now” does the rest.
+- **If something goes wrong,** the version before it stays or comes back. When the computer is switched off in the middle, the setup starts again by itself. Your settings, your password and all saved copies stay.
+- **If it cannot update itself, the window says so:** when it has not reached GitHub for two weeks, when no calm moment has come for two weeks, or when the page names a newer version without our signature. In the last case there is no download button, and you should not download anything by hand either. If the version is ours, we write about it by e-mail to everybody who has confirmed their address.
+- `Dir3Update.exe` is the same file as `Dir3Setup.exe`. It has a name of its own, so that the number of downloads on the website counts what people download, not what installed copies fetch.
+- **Version 1.0.2 and older cannot do this yet.** Run the new setup once over them.
 
 ## Check your download
 
@@ -99,8 +109,8 @@ If your antivirus complains about Dir3, leave it switched on and [tell us](https
 
 All tests so far are the maker’s own. Nobody independent has repeated them.
 
-- Before a release, 1058 automatic tests of the engine and 509 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
-- The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.
+- Before a release, 1143 automatic tests of the engine and 520 of the setup have to pass. They run on Windows 11 and include harmless programs that scramble files in dozens of ways: fast, slow, from several processes, with the dates put back, around the bait files. An attack that comes over the network is only simulated.
+- The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte. Version 1.1.0 was also made to update itself there: from a page with a wrong signature, over a line that broke in the middle, with a restart of Windows in the middle of the installation, and to a version that does not start, after which the earlier one came back by itself. Its window was opened 300 times in a row.
 - Not tried yet: real ransomware, Windows 10, safe mode, a network of several real computers, and weeks of daily work.
 
 You can try it yourself. The page “Try the protection” makes 40 worthless files in a folder of its own and starts a small program that scrambles only those, the way ransomware does.
@@ -119,9 +129,10 @@ Run these commands as an administrator. The first installs or updates without a 
 & "C:\Program Files\Dir3\Dir3Remove.exe" --remove --quiet --data
 ```
 
-- **After a quiet installation nothing is protected yet.** Somebody has to open Dir3 on that computer and choose the folders.
+- **A quiet installation protects from the first minute:** the desktop, the documents and the pictures of everybody who has an account on the computer, then folders with databases or many documents. The folders of somebody who signs in later for the first time follow within a quarter of an hour. The first person who opens the window of Dir3 is asked for an e-mail address, once for the whole computer. The protection does not wait for that.
+- **Every computer updates itself,** also when a password is set. If you want to decide about new versions yourself, choose “Only tell me” under “Settings”.
 - There is no central console and no group policy. The folders, the password and all other settings are made in the window of each computer. None of them can be set on the command line.
-- If a password is set for Dir3, it can be neither updated nor removed quietly (exit code 10), because the password is asked for in a window. If no password is set, an update or a removal is refused while somebody is connected remotely, and for an hour after that (exit code 14). This does not apply in the first hour after the first installation: if you only ever reach the computer remotely, set a password in that hour.
+- What follows is about a setup that you start yourself, not about the updates that Dir3 installs. If a password is set for Dir3, it can be neither updated nor removed quietly (exit code 10), because the password is asked for in a window. If no password is set, an update or a removal is refused while somebody is connected remotely, and for an hour after that (exit code 14). This does not apply in the first hour after the first installation: if you only ever reach the computer remotely, set a password in that hour.
 - `--lang en` sets the language (also ar, tr, de, fr, es, pt, ru, ur, fa, hi, id, zh). Without it a new installation takes the language of Windows.
 - The log is `C:\Windows\Logs\Dir3\setup.log`.
 

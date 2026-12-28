@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../f/latin-bold.woff2" as="font" type="font/woff2" crossorigin>
 <script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../style.css?53d53e03">
-<script src="../numbers.js?e8d04e95" defer></script><script src="../site.js?8fd5451c" defer></script>
+<link rel="stylesheet" href="../style.css?e6e91b0f">
+<script src="../numbers.js?ca4cc722" defer></script><script src="../site.js?8fd5451c" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to the text</a>
 <div class="alarm"><div class="wide"><p><b>Are your files encrypted?</b> <a href="../encrypted/">Do this first</a>.</p></div></div><header class="top"><div class="wide">
@@ -28,7 +28,7 @@
 <h2>In one sentence</h2>
 <p>Dir3 is a free program for Windows that freezes a program which starts scrambling your files, and brings the damaged files back from its own copies.</p>
 <h2>In one paragraph</h2>
-<p>Dir3 protects a Windows computer against ransomware. It watches what programs do to the files in the folders you choose. When one of them starts scrambling files, Dir3 freezes it, shows its name and asks what to do. One button stops the program and brings the damaged files back from copies that Dir3 keeps on the same computer and, if you like, outside it. Before any attack it shows which doors stand open that attackers use, such as Remote Desktop without protection, and closes most of them with a button. There is no account and no advertising, and nothing is sent to its maker.</p>
+<p>Dir3 protects a Windows computer against ransomware. It watches what programs do to the files on the desktop, in the documents and in the pictures of everybody on the computer, and in every folder you add. When one of them starts scrambling files, Dir3 freezes it, shows its name and asks what to do. One button stops the program and brings the damaged files back from copies that Dir3 keeps on the same computer and, if you like, outside it. Before any attack it shows which doors stand open that attackers use, such as Remote Desktop without protection, and closes most of them with a button. At the first start it asks for an e-mail address, and for nothing else: no password, no payment. There is no advertising, no file leaves the computer unless its owner sets up a copy outside, and Dir3 keeps itself up to date.</p>
 <h2>Facts</h2>
 <table>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>Version</td>
-<td>1.0.2, 27 December 2026</td>
+<td>1.1.0, 29 December 2026</td>
 </tr>
 <tr>
 <td>Price</td>
@@ -56,6 +56,18 @@
 <tr>
 <td>Size</td>
 <td>45 MB to download, about 166 MB installed</td>
+</tr>
+<tr>
+<td>First start</td>
+<td>One page: an e-mail address. The protection is on before that.</td>
+</tr>
+<tr>
+<td>Updates</td>
+<td>By itself, when nobody is using the computer or after some days while somebody works, and only files with the signature of its maker</td>
+</tr>
+<tr>
+<td>In a company</td>
+<td>One command installs it without a window. There is no central console: each computer has its own window and its own settings.</td>
 </tr>
 <tr>
 <td>Languages</td>
@@ -93,8 +105,8 @@
 </ul>
 <h2>How it was tested</h2>
 <ul>
-<li>Before a release, 1058 automatic tests of the engine and 509 of the setup have to pass.</li>
-<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte.</li>
+<li>Before a release, 1143 automatic tests of the engine and 520 of the setup have to pass.</li>
+<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte. Version 1.1.0 was also made to update itself there: from a page with a wrong signature, over a line that broke in the middle, with a restart of Windows in the middle of the installation, and to a version that does not start, after which the earlier one came back by itself. Its window was opened 300 times in a row.</li>
 <li>Not tried yet: real ransomware, Windows 10, safe mode, a network of several real computers, and weeks of daily work.</li>
 </ul>
 <h2>If you want to test it</h2>
@@ -106,6 +118,7 @@
 <p><a dir="ltr" href="mailto:info@dir3.app">info@dir3.app</a>, in English or Arabic. One person reads the letters, so an answer may take a few days. Please report security holes <a href="https://github.com/hamzanabulse/dir3/security/advisories/new">privately</a>.</p></div></div></main>
 <footer class="end"><div class="wide">
 <ul><li><a href="../licence/">Licence</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../changes/">What is new</a></li><li><a href="../press/">Press</a></li><li><a href="https://github.com/hamzanabulse/dir3" rel="noopener">GitHub</a></li><li><a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a></li></ul>
+
 <ul><li><a href="../press/" lang="en" hreflang="en" dir="ltr" data-say="Read this page in English" aria-current=true>English</a></li><li><a href="../ar/press/" lang="ar" hreflang="ar" dir="rtl" data-say="اقرأ هذه الصفحة بالعربية">العربية</a></li></ul>
 <p>Dir3 is free to use. Its source code is not public. Windows is a trademark of Microsoft. Dir3 has no connection with Microsoft or with the other companies named here.</p>
 </div></footer>

@@ -487,4 +487,190 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .numbers .soft { color: var(--soft); margin-top: 10px }
 @media (max-width: 620px) { .tiles { grid-template-columns: minmax(0, 1fr) } .tiles div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 16px } .tiles dd { margin: 0; text-align: end } .tiles b { font-size: 1.9rem } }
 
-@media print { .top nav, .menu, .langs, .sky, .copy, .alarm { display: none } .show, .last, .band, .end { background: none; color: inherit } .step, .step .wide, .last .wide { min-height: 0; display: block } section, .page { padding-block: 18px } }
+/* ---- the pages that speak to one kind of reader (landing.py, office.js) */
+:is(.play, .land, .office, .quiz) :is(button, .button) { font-family: inherit }
+.play { background: var(--night); color: #eef3fc; padding-block: clamp(26px, 4vw, 48px) clamp(40px, 6vw, 76px) }
+.play h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -.02em }
+[dir=rtl] .play h1 { letter-spacing: 0 }
+.play .lead { color: #c9d6ef; margin-top: 10px; max-width: 46em }
+.play a:not(.button) { color: inherit }
+:is(.play, .land) .button { background: #2368e8; color: #fff }
+:is(.play, .land) :focus-visible { outline-color: #cfe2ff }
+
+/* the pretend computer */
+.pc { position: relative; display: flex; flex-direction: column; background: #071330; color: #dbe5f8; border: 1px solid #27407a; border-radius: 12px; overflow: hidden; transition: border-color .2s, box-shadow .3s }
+.pc-top { display: flex; align-items: center; gap: 4px 22px; padding: 9px 16px; background: #0d1f49; font-size: .95rem; line-height: 1.5; white-space: nowrap }
+.pc-top > b:first-child { margin-inline-end: auto }
+.pc-top [data-hit], .clock { font-variant-numeric: tabular-nums; display: inline-block; min-width: 1.4em; text-align: end }
+.clock { min-width: 2.6em }
+.files-in { position: relative; flex: 1 }
+.files { list-style: none; margin: 0; padding: 18px 12px 12px; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 10px 3px }
+.files li { text-align: center; font-size: 10.5px; line-height: 1.45; color: #a9badb; letter-spacing: -.01em }
+.files span { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; unicode-bidi: plaintext; text-align: center }
+.files i { display: block; width: 25px; height: 31px; margin: 0 auto 3px; border-radius: 3px; background: #5b9bff; clip-path: polygon(0 0, 66% 0, 100% 27%, 100% 100%, 0 100%) }
+.files li:nth-child(3n) i { background: #4a8bf3 }
+.files li:nth-child(5n + 1) i { background: #7db1ff }
+.files li.bad:nth-child(n) i { background: #ff5a4e }
+.files .bad span { color: #ff9d95; direction: ltr; font: 400 9.5px/1.6 var(--mono); letter-spacing: -.04em }
+.tell-it { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 58px; padding: 9px 16px; border-top: 1px solid #1c3062; line-height: 1.5 }
+.tell { flex: 1 1 15em; margin: 0 }
+.back { font: 700 1rem/1.5 var(--text); color: #04122e; background: var(--ice); border: 0; border-radius: 6px; padding: 8px 18px; cursor: pointer }
+.back:hover { background: #cde7ff }
+.pc[data-now=held] { border-color: var(--ice); box-shadow: 0 0 0 3px rgb(164 212 255 / .28) }
+.pc[data-now=lost] { border-color: #ff5a4e }
+.pc[data-now=whole] { border-color: #5b9bff }
+.pc[data-now=dark] .files { filter: brightness(.42) }
+.pc[data-now=dark] .pc-top { background: #0a1123; color: #8798ba }
+@media (prefers-reduced-motion: no-preference) { .pc[data-now=dark] .files { animation: dark .6s } @keyframes dark { from { opacity: 0 } 55% { opacity: 0 } to { opacity: 1 } } }
+.veil { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 20px; text-align: center; background: rgb(4 11 29 / .82) }
+.veil[hidden] { display: none }
+.veil .button { border: 0; cursor: pointer; font-size: 1.35rem; padding: 14px 54px }
+.veil p { color: #c9d6ef }
+
+/* pressed by the reader: with Dir3 and without */
+.desk { margin-top: 28px }
+.keys { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 16px }
+.keys .button { border: 0; cursor: pointer; font-size: 1.05rem }
+.keys label { display: inline-flex; align-items: center; gap: 9px; cursor: pointer; padding: 8px 0 }
+.keys input { width: 18px; height: 18px; accent-color: var(--blue) }
+.danger { background: #c2362b; color: #fff }
+.office .small { max-width: 52em }
+html:not(.js) :is(.office, .game, .answers, .cost, #cost) { display: none }
+
+/* the game */
+.game { display: grid; grid-template-columns: minmax(0, 17fr) minmax(0, 10fr); gap: 20px; margin-top: 24px; scroll-margin-top: calc(var(--bar) + 10px) }
+.till { background: #0d1f49; border: 1px solid #27407a; border-radius: 12px; padding: clamp(14px, 2vw, 24px); display: grid }
+.work { display: flex; flex-direction: column }
+.work[hidden] { display: none }
+.who { color: #9db0d3; font-size: .95rem }
+.sum { font-size: clamp(1.2rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.45; min-height: 2.9em; margin-top: 2px }
+.play .answers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px }
+.play .game .answers button { font-weight: 700; font-size: 1.35rem; line-height: 1.4; padding: 12px 0; color: #eef3fc; background: #17346f; border: 1px solid #40629f; border-radius: 8px; cursor: pointer; touch-action: manipulation }
+.play .game .answers button:hover { background: #204489 }
+.served { color: #9db0d3; margin-top: 10px; font-size: .95rem }
+.plug { margin-top: auto; font: 700 clamp(1.25rem, 2vw, 1.55rem)/1.4 var(--text); color: #fff; background: #cf3428; border: 0; border-radius: 10px; padding: clamp(16px, 2.2vw, 26px) 12px; cursor: pointer; touch-action: manipulation; box-shadow: inset 0 -4px 0 rgb(0 0 0 / .22) }
+.plug:hover { background: #e04034 }
+.plug:active { transform: translateY(2px); box-shadow: inset 0 -2px 0 rgb(0 0 0 / .22) }
+.hands { color: #9db0d3; font-size: .88rem; line-height: 1.5; margin-top: 10px }
+@media (hover: none) and (pointer: coarse) { .hands { display: none } }
+.result:focus { outline: none }
+.game .result h2 { font-size: 1.4rem; line-height: 1.4 }
+.versus { width: 100%; border-collapse: collapse; margin-top: 12px }
+.versus :is(th, td) { padding: 8px 0; border-bottom: 1px solid #27407a; text-align: end; font-weight: 700; line-height: 1.4; vertical-align: bottom }
+.versus tbody th { font-weight: 400; color: #b9c8e4; text-align: start; padding-inline-end: 10px }
+.versus :is(th, td) + :is(th, td) { padding-inline-start: 12px }
+.versus tbody td:last-child, .versus thead th:last-child { color: var(--ice) }
+.versus.alone :is(td, th):last-child { display: none }
+.versus.alone tbody td { color: inherit }
+.versus.alone tbody td:nth-child(2) { display: table-cell }
+.game .result > p { margin-top: 12px; line-height: 1.6 }
+.game .note { color: #9db0d3; font-size: .9rem }
+.choices { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px }
+.choices [hidden] { display: none }
+.choices button:not(.button) { font: 700 1rem/1.5 var(--text); color: inherit; background: none; border: 1px solid currentColor; border-radius: 6px; padding: 8px 16px; cursor: pointer; opacity: .92 }
+.choices button:not(.button):hover { opacity: 1; background: rgb(120 160 230 / .18) }
+.choices .button { border: 0; cursor: pointer; font-size: 1.05rem; padding: 10px 20px }
+
+/* the ten questions */
+.quiz { margin-top: 26px; background: var(--page); color: var(--ink); border-radius: 12px; padding: clamp(20px, 4vw, 48px); scroll-margin-top: calc(var(--bar) + 14px) }
+.play .quiz a:not(.button) { color: var(--blue) }
+.quiz .of { color: var(--soft) }
+.bar { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 8px }
+.bar i { display: block; height: 100%; background: var(--blue); transform: scaleX(0); transform-origin: 0 50%; transition: transform .25s }
+[dir=rtl] .bar i { transform-origin: 100% 50% }
+.qs { list-style: none; margin: 0; padding: 0 }
+.q { padding-top: 24px }
+.q h2 { font-size: clamp(1.35rem, 2.9vw, 2.05rem); line-height: 1.3; outline: none; max-width: 24em; text-wrap: pretty }
+[dir=rtl] .q h2 { line-height: 1.55 }
+.q .soft { color: var(--soft); margin-top: 10px }
+.js .qs:not(.up) .q + .q, .js .q .fix { display: none }
+.js .q h2 { min-height: 2.6em } [dir=rtl].js .q h2 { min-height: 3.1em }
+.js .q .soft { min-height: 3.4em }
+.q .answers { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px }
+.q .answers button { flex: 1 1 8.5em; font-weight: 700; font-size: 1.1rem; line-height: 1.5; padding: 13px 14px; color: var(--ink); background: var(--tint); border: 1px solid var(--line); border-radius: 8px; cursor: pointer }
+.q .answers button:hover { border-color: var(--blue); color: var(--blue) }
+.prev { font: 400 1rem/1.5 var(--text); color: var(--soft); background: none; border: 0; padding: 8px 0; margin-top: 16px; cursor: pointer; text-decoration: underline; text-underline-offset: .2em }
+.quiz .score { --score: 0; width: 148px; height: 148px; border-radius: 50%; display: grid; place-content: center; text-align: center; line-height: 1.2; background: radial-gradient(closest-side, var(--page) 83%, transparent 84%), conic-gradient(var(--blue) calc(var(--score) * 1%), var(--line) 0) }
+.quiz .score b { font-size: 3.2rem; line-height: 1; font-variant-numeric: tabular-nums }
+.quiz .score span { color: var(--soft); font-size: .95rem; margin-top: 6px }
+.quiz .band { background: none; color: inherit; font-size: clamp(1.4rem, 3vw, 1.9rem); margin-top: 20px }
+.quiz .todo h3 { margin-top: 28px; font-size: 1.2rem }
+.quiz .todo .steps { margin-top: 12px }
+.quiz .small { margin-top: 18px }
+
+/* what the pages are made of */
+.points { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 26px var(--gap); margin-top: 34px }
+.points:has(> :nth-child(4):last-child), .land ~ .no ul:has(> :nth-child(4):last-child) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)) }
+.ten:has(> :nth-child(6):last-child) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)) }
+.points li { border-top: 1px solid var(--line); padding-top: 16px; color: var(--soft) }
+.points li b { display: block; color: var(--ink); font-size: 1.1em; line-height: 1.45; margin-bottom: 4px }
+.tint :is(.points li, .ten li, .facts-table, .facts-table div) { border-color: color-mix(in srgb, var(--line) 80%, var(--soft)) }
+.land .wide { min-height: clamp(420px, 42vw, 580px); justify-content: center; padding-block: 56px }
+.land::after { background: linear-gradient(90deg, rgb(3 9 25 / .97), rgb(3 9 25 / .93) 42%, rgb(3 9 25 / .55) 60%, rgb(3 9 25 / 0) 80%) }
+[dir=rtl] .land::after { background: linear-gradient(270deg, rgb(3 9 25 / .97), rgb(3 9 25 / .93) 42%, rgb(3 9 25 / .55) 60%, rgb(3 9 25 / 0) 80%) }
+.land h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); max-width: min(13em, 62%) }
+.land .lead { color: #d3def3; max-width: min(33em, 56%); margin-top: 18px }
+.land .facts { color: #9db0d3; max-width: min(36em, 58%) }
+.land a:not(.button) { color: inherit }
+.land .button { padding: 14px 30px; font-size: 1.08em }
+.first-try { font-weight: 700 }
+.show .first-try { color: #d3def3 }
+.ways { list-style: none; padding: 0; margin-top: 32px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px }
+.ways li { grid-column: span 3 }
+.ways .wide-one { grid-column: span 6 }
+.ways a { display: flex; flex-direction: column; height: 100%; padding: 20px 22px; color: var(--ink); background: var(--page); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; transition: border-color .15s, transform .15s }
+.ways a:hover { border-color: var(--blue); transform: translateY(-2px) }
+.ways b { font-size: 1.15rem; line-height: 1.4 }
+.ways span { color: var(--soft); margin-top: 6px }
+.ways em { font-style: normal; font-weight: 700; color: var(--blue); margin-top: auto; padding-top: 14px }
+.ways .wide-one a { background: var(--deep); color: var(--deep-ink); border-color: var(--deep); padding: 26px 28px }
+.ways .wide-one b { font-size: clamp(1.35rem, 2.4vw, 1.75rem) }
+.ways .wide-one span { color: var(--deep-soft) }
+.ways .wide-one em { color: var(--ice) }
+.cost { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; align-items: end }
+.cost label { font-weight: 700; line-height: 1.4 }
+.cost input { display: block; width: 100%; margin-top: 6px; font: 400 1.1rem/1.5 var(--text); font-variant-numeric: tabular-nums; color: var(--ink); background: var(--page); border: 1px solid #8794ad; border-radius: 6px; padding: 10px 14px }
+[dir=rtl] .cost input { text-align: right }
+.cost dl, .cost .small { grid-column: 1 / -1; margin: 0 }
+.cost dl div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 18px; padding: 12px 0; border-top: 1px solid var(--line) }
+.cost dd { margin: 0; font-size: 1.9rem; line-height: 1.2; font-weight: 700; font-variant-numeric: tabular-nums }
+.two > div > pre { margin-top: 20px }
+.codes { margin-top: 0 }
+.codes div { grid-template-columns: 7em minmax(0, 1fr); padding: 10px 0 }
+.codes .heads { color: var(--soft) }
+.codes .heads dt { font-weight: 400 }
+.codes dt.mono { text-align: start }
+.give .paper { max-width: 300px; margin-inline: auto }
+.paper { border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 26px 54px -30px rgb(6 16 38 / .55); background: #fff }
+.sheet { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr) }
+.sheet .paper { margin-inline: auto; max-width: min(100%, 420px) }
+.texts { list-style: none; padding: 0; margin-top: 30px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px var(--gap) }
+.texts h3 { font-size: 1.2rem }
+.ready { white-space: pre-line; margin-top: 10px; padding: 16px 20px; background: var(--page); border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; line-height: 1.7 }
+[dir=rtl] .ready { line-height: 1.9 }
+.texts .copy { margin-top: 12px }
+.strip { list-style: none; margin: 26px 0 0; padding: 4px 4px 16px; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity }
+.strip li { flex: 0 0 auto; width: 216px; scroll-snap-align: start }
+.strip img { border: 1px solid var(--line); border-radius: 8px; width: 100%; height: auto }
+.files-to-take { margin-top: 14px; line-height: 2.1 }
+.soft { color: var(--soft) }
+@media (max-width: 1000px) { .ways li { grid-column: span 6 } .ways .wide-one { grid-column: span 12 } .texts { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 860px) {
+  .game { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 16px }
+  .files { grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 6px 5px; padding: 12px 12px 8px }
+  .files span { display: none }
+  .files i { width: 100%; height: auto; aspect-ratio: 4 / 5; margin: 0; border-radius: 2px }
+  .tell-it { min-height: 50px; padding: 7px 12px }
+  .game .pc:not([data-now=held], [data-now=back], [data-now=whole]) .tell-it { display: none }
+  .plug { margin-top: 14px }
+  .sum { min-height: 0 }
+  .sheet { grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-width: 760px) {
+  .land .wide { min-height: 0; padding-block: 52vw 34px }
+  .land::after, [dir=rtl] .land::after { background: linear-gradient(rgb(3 9 25 / .25), rgb(3 9 25 / 0) 16vw, rgb(3 9 25 / 0) 26vw, #030919 58vw) }
+  .land :is(h1, .lead, .facts) { max-width: none }
+}
+@media (max-width: 560px) { .ways li, .ways .wide-one { grid-column: span 12 } .files { grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 5px 4px; padding: 10px 10px 8px } .pc-top { gap: 12px; padding: 7px 12px; font-size: .88rem } .who { display: none } .till { padding: 12px 14px 14px } .served { margin-top: 6px } .plug { margin-top: 10px; padding-block: 15px } .keys .button { width: 100% } .cost { grid-template-columns: minmax(0, 1fr) } .q .answers button { flex-basis: 100% } .play .q .answers { display: flex } }
+
+@media print { .top nav, .menu, .langs, .sky, .copy, .alarm, .choices, .quiz .aside, .play > .wide > :is(h1, .lead), .play ~ section { display: none } .play { background: none; color: inherit; padding: 0 } .quiz { padding: 0 } .show, .last, .band, .end { background: none; color: inherit } .step, .step .wide, .last .wide { min-height: 0; display: block } section, .page { padding-block: 18px } }

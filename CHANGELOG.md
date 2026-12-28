@@ -1,5 +1,35 @@
 # What is new in Dir3
 
+## 1.1.0
+
+29 December 2026
+
+**New**
+
+- **Dir3 updates itself.** Once a day it asks its page on GitHub for the newest version, downloads it, checks our signature on it and installs it when nobody is using the computer. If no such moment comes for some days, it does so while you work, without opening a window. If the new version does not start, the old one comes back by itself. “Update now” on the home page does it at once. In the settings you can choose that Dir3 only tells you about new versions, or does not look at all. The signature is our own, and Dir3 checks it. It is not the certificate that Windows looks for: Dir3 has none yet, so Windows still warns when you open the setup file yourself. [How it updates itself](README.md#how-it-updates-itself).
+- **The first start asks for your e-mail address and nothing else.** The seven pages of questions are gone. If you update from an older version, you are asked once as well. We write when there is a new version, or a new trick of ransomware that you can do something about, at most twice a month. The address goes to Hostinger, the company that sends our letters. Nothing about your computer or your files goes with it. [Privacy](PRIVACY.md) says the rest.
+- **The protection begins with the installation.** It does not wait for the address or for an open window. Dir3 protects the desktop, the documents and the pictures of everybody who has an account on the computer, and looks for folders with databases or many documents. The folders of somebody who signs in later for the first time are added within a quarter of an hour. Until now nothing was protected until somebody had opened Dir3 and chosen folders. If you update from an older version, the folders you chose stay as they are.
+- **Several people on one computer.** An alarm now opens the window for everybody who is signed in, also when somebody else has Dir3 open already. After an update the icon beside the clock comes back for each of them.
+- The home page names the steps that make your protection stronger: a password, alarms on your phone, a try with worthless files, the open doors. You do them when it suits you. After you have set a password, Dir3 shows you the recovery code at once, and it shows you the list of doors before one button closes the easy ones.
+
+**When the disk gets full**
+
+- Dir3 now leaves out files that have no copy yet before it fills your disk: once less than 20 GB is free (a small disk: a tenth of it), small files a little later, or once the size limit is reached and no more than a fifth of the disk, or 200 GB, is free. The home page says how many files have no copy. Free some space or raise the limit, and Dir3 copies them by itself.
+- When the saved copies are over their size limit, Dir3 now works out first whether giving up old versions would make enough room. Until now it shortened your history to about a week even when that did not help.
+
+**Repaired**
+
+- If another program is holding a file of Dir3, the setup says so before it stops the protection. Until now it stopped the protection first, tried for some seconds and put everything back.
+- If Dir3 was stopped while its saved copies were being moved to another disk, half a copy stayed at the new place, and the next try failed because of it. Dir3 now clears that away by itself, and an update waits until the move is done.
+- A bad spot on the disk below the index of the saved copies could keep the protection from starting when Windows reported it as a fault of the whole disk. Dir3 now goes back to its spare index in this case as well.
+- If a suspicion turned into a real attack while the window was closed, the window did not open again. It does now.
+- If the network dropped in the very second in which Dir3 looked for the copies of another computer, it said that there were none. It now says that the place cannot be reached.
+- If you started Dir3 twice in quick succession on a slow or busy computer, two windows could open. The second start now waits for the first window.
+- Smaller things: some messages about places in the network came in English only. The desktop, the documents and the pictures now have the names that Windows shows. The search in the help also finds “email”.
+- The licence says two new things: Dir3 installs new versions by itself, but never one with other terms, and help or other programs from the maker of Dir3 may cost money. Using Dir3 is free as before, at home and at work.
+
+If you have an older version, run the setup once over it. From then on Dir3 keeps itself up to date. Your settings and all saved copies stay as they are.
+
 ## 1.0.2
 
 27 December 2026

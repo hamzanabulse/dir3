@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../f/latin-bold.woff2" as="font" type="font/woff2" crossorigin>
 <script>(d=>{d.classList.add('js');addEventListener('error',e=>{/site\.js/.test(e.target.src)&&d.classList.remove('js')},true)})(document.documentElement)</script>
-<link rel="stylesheet" href="../style.css?53d53e03">
-<script src="../numbers.js?e8d04e95" defer></script><script src="../site.js?8fd5451c" defer></script>
+<link rel="stylesheet" href="../style.css?e6e91b0f">
+<script src="../numbers.js?ca4cc722" defer></script><script src="../site.js?8fd5451c" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to the text</a>
 <div class="alarm"><div class="wide"><p><b>Are your files encrypted?</b> <a href="../encrypted/">Do this first</a>.</p></div></div><header class="top"><div class="wide">
@@ -24,6 +24,33 @@
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main"><div class="wide page"><div class="prose"><h1>What is new in Dir3</h1>
+<h2>1.1.0</h2>
+<p>29 December 2026</p>
+<p><strong>New</strong></p>
+<ul>
+<li><strong>Dir3 updates itself.</strong> Once a day it asks its page on GitHub for the newest version, downloads it, checks our signature on it and installs it when nobody is using the computer. If no such moment comes for some days, it does so while you work, without opening a window. If the new version does not start, the old one comes back by itself. “Update now” on the home page does it at once. In the settings you can choose that Dir3 only tells you about new versions, or does not look at all. The signature is our own, and Dir3 checks it. It is not the certificate that Windows looks for: Dir3 has none yet, so Windows still warns when you open the setup file yourself. <a href="README.md#how-it-updates-itself">How it updates itself</a>.</li>
+<li><strong>The first start asks for your e-mail address and nothing else.</strong> The seven pages of questions are gone. If you update from an older version, you are asked once as well. We write when there is a new version, or a new trick of ransomware that you can do something about, at most twice a month. The address goes to Hostinger, the company that sends our letters. Nothing about your computer or your files goes with it. <a href="../privacy/">Privacy</a> says the rest.</li>
+<li><strong>The protection begins with the installation.</strong> It does not wait for the address or for an open window. Dir3 protects the desktop, the documents and the pictures of everybody who has an account on the computer, and looks for folders with databases or many documents. The folders of somebody who signs in later for the first time are added within a quarter of an hour. Until now nothing was protected until somebody had opened Dir3 and chosen folders. If you update from an older version, the folders you chose stay as they are.</li>
+<li><strong>Several people on one computer.</strong> An alarm now opens the window for everybody who is signed in, also when somebody else has Dir3 open already. After an update the icon beside the clock comes back for each of them.</li>
+<li>The home page names the steps that make your protection stronger: a password, alarms on your phone, a try with worthless files, the open doors. You do them when it suits you. After you have set a password, Dir3 shows you the recovery code at once, and it shows you the list of doors before one button closes the easy ones.</li>
+</ul>
+<p><strong>When the disk gets full</strong></p>
+<ul>
+<li>Dir3 now leaves out files that have no copy yet before it fills your disk: once less than 20 GB is free (a small disk: a tenth of it), small files a little later, or once the size limit is reached and no more than a fifth of the disk, or 200 GB, is free. The home page says how many files have no copy. Free some space or raise the limit, and Dir3 copies them by itself.</li>
+<li>When the saved copies are over their size limit, Dir3 now works out first whether giving up old versions would make enough room. Until now it shortened your history to about a week even when that did not help.</li>
+</ul>
+<p><strong>Repaired</strong></p>
+<ul>
+<li>If another program is holding a file of Dir3, the setup says so before it stops the protection. Until now it stopped the protection first, tried for some seconds and put everything back.</li>
+<li>If Dir3 was stopped while its saved copies were being moved to another disk, half a copy stayed at the new place, and the next try failed because of it. Dir3 now clears that away by itself, and an update waits until the move is done.</li>
+<li>A bad spot on the disk below the index of the saved copies could keep the protection from starting when Windows reported it as a fault of the whole disk. Dir3 now goes back to its spare index in this case as well.</li>
+<li>If a suspicion turned into a real attack while the window was closed, the window did not open again. It does now.</li>
+<li>If the network dropped in the very second in which Dir3 looked for the copies of another computer, it said that there were none. It now says that the place cannot be reached.</li>
+<li>If you started Dir3 twice in quick succession on a slow or busy computer, two windows could open. The second start now waits for the first window.</li>
+<li>Smaller things: some messages about places in the network came in English only. The desktop, the documents and the pictures now have the names that Windows shows. The search in the help also finds “email”.</li>
+<li>The licence says two new things: Dir3 installs new versions by itself, but never one with other terms, and help or other programs from the maker of Dir3 may cost money. Using Dir3 is free as before, at home and at work.</li>
+</ul>
+<p>If you have an older version, run the setup once over it. From then on Dir3 keeps itself up to date. Your settings and all saved copies stay as they are.</p>
 <h2>1.0.2</h2>
 <p>27 December 2026</p>
 <ul>
@@ -69,6 +96,7 @@
 <p>Not there yet: a digital signature. Dir3 does not update itself: it tells you about a new version, and you install it.</p></div></div></main>
 <footer class="end"><div class="wide">
 <ul><li><a href="../licence/">Licence</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../changes/">What is new</a></li><li><a href="../press/">Press</a></li><li><a href="https://github.com/hamzanabulse/dir3" rel="noopener">GitHub</a></li><li><a href="mailto:info@dir3.app" dir="ltr">info@dir3.app</a></li></ul>
+
 <ul><li><a href="../changes/" lang="en" hreflang="en" dir="ltr" data-say="Read this page in English" aria-current=true>English</a></li><li><a href="../ar/changes/" lang="ar" hreflang="ar" dir="rtl" data-say="اقرأ هذه الصفحة بالعربية">العربية</a></li></ul>
 <p>Dir3 is free to use. Its source code is not public. Windows is a trademark of Microsoft. Dir3 has no connection with Microsoft or with the other companies named here.</p>
 </div></footer>

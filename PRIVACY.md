@@ -1,14 +1,20 @@
 # Privacy
 
-Last changed: 28 December 2026
+Last changed: 29 December 2026
 
-**In short:** Dir3 works on your computer. The maker of Dir3 gets no files and no account data from it. The maker sees a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). On the website, Microsoft Clarity also shows the maker how the pages are used. There is no account.
+**In short:** Dir3 works on your computer. One thing goes from it to the maker of Dir3: the e-mail address you enter at the first start. No files, no names of files and nothing about your computer go with it. The maker also sees whether one of our letters was opened and which link in it was pressed. Beyond that there are a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). On the website, Microsoft Clarity also shows the maker how the pages are used. There is no account.
 
 ## The program
 
 **What stays on your computer.** The saved copies of your files, the settings, the history and the incidents are in `C:\ProgramData\Dir3`. When Dir3 freezes a program, it also keeps a picture of that program’s memory for a later examination. This picture may contain passwords. It is stored encrypted, opens only on this computer, and never leaves it unless you save the incident for an expert yourself.
 
-**The one connection that is on from the start.** Once a day, for each person who is signed in to Windows, Dir3 reads the number of the newest version from a small file on GitHub. If GitHub cannot be reached, it tries again after three hours. The request says nothing about you or your computer. GitHub sees your internet address, as with every website, and counts how often the file is read. Nobody but GitHub sees the addresses. You can switch this off in the settings.
+**Other people on this computer.** Dir3 protects the desktop, the documents and the pictures of everybody who uses the computer, also of somebody who signs in later for the first time. So it keeps copies of their files too. Nobody can bring back a file they are not allowed to read, except somebody with administrator rights, the Dir3 password or the recovery code. Everybody who is signed in sees an alarm: the name of the program, who started it, and those damaged files they are allowed to read. The e-mail address is shown in full to the person who gave it, and to whoever has administrator rights or the Dir3 password. The others see its first letter and what comes after the @.
+
+**Your e-mail address.** Dir3 asks for it once for each computer, at the first start. We use it for one thing: a letter when there is a new version of Dir3, or a new trick of ransomware that you can do something about, at most two a month. Dir3 hands the address to Hostinger, the company that sends the letters, and sends nothing else with it. Hostinger sees your internet address when that happens, as every website does. Hostinger keeps it for us, together with the day and the language of the letters. The first letter asks you to confirm with a button. If you do not press it, no other letter follows, and Dir3 works all the same. Every letter has a link to unsubscribe. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is given to nobody else.
+
+On your computer the address stands in the settings of Dir3, in the closed folder named above. There you can put another one in its place, but you cannot leave the field empty. A new address does not take the old one off the list: use the link in one of the letters for that, or write to us. When you remove Dir3, you choose whether the saved copies stay. If they stay, the settings and the address stay with them. If you have them deleted, all of this stays for seven more days, then Windows deletes the folder. Copies that you had moved to another disk are not in that folder and stay; the setup names the place. With the Dir3 password or the recovery code you can have everything deleted at once. Two small things stay: the log of the setup in `C:\Windows\Logs\Dir3`, and the folder `%LOCALAPPDATA%\Dir3` of a person who was not signed in during the removal. If you want the address deleted at Hostinger as well, write to [info@dir3.app](mailto:info@dir3.app). The protection does not depend on the address: it begins with the installation.
+
+**The connection that is on from the start.** Once a day Dir3 asks GitHub for the newest version. If GitHub cannot be reached, it tries again after three hours. If there is a newer version, Dir3 downloads it from GitHub, checks our signature on it, and installs it when nobody is using the computer, or after some days while somebody works. The requests say nothing about you or your computer. GitHub sees your internet address, as with every website, and counts how often the files are read. Nobody but GitHub sees the addresses. From this count the maker of Dir3 can tell roughly how many installations there are. In the settings you can choose that Dir3 only tells you about new versions, or never asks.
 
 **What you can switch on yourself:**
 
@@ -33,7 +39,7 @@ Google also shows the maker of Dir3 which searches this website appeared in, how
 
 **The number of downloads** on the first page comes from GitHub. Your browser asks GitHub for it when the page opens, and again every five minutes while you look at it. GitHub sees your internet address, as it does for the page itself.
 
-**News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
+**News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger sees your internet address then. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
 
 ## Who is responsible
 
@@ -55,5 +61,7 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 ## Changes
 
 If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
+
+29 December 2026, version 1.1.0: Dir3 asks for an e-mail address at the first start, and it downloads and installs new versions by itself.
 
 28 December 2026: the website counts visits and presses on the download button, in the way described above under “How we count”. It also uses Microsoft Clarity, in the way described under “How the pages are used”.

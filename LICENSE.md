@@ -8,6 +8,8 @@ By installing or using Dir3 you accept these terms. If you do not accept them, d
 
 You may install and use Dir3 free of charge on any number of computers that you own or look after: at home, in a school, in a shop or in a company.
 
+Help, work or other programs that the maker of Dir3 may offer can cost money and have terms of their own. You do not need any of them to use Dir3.
+
 ## 2. Passing it on
 
 You may give the original, unchanged setup file to other people free of charge, and software catalogues may offer it. Where you can, please link to the official page instead, so that people get the newest version. A technician may install Dir3 for customers and charge for the work, but not for Dir3.
@@ -28,7 +30,7 @@ Dir3 contains parts made by others, for example .NET and the Windows App SDK by 
 
 ## 6. What Dir3 cannot do
 
-Dir3 lowers a risk. It cannot stop or undo every attack. It does not decrypt files that were encrypted before it was installed or outside its protection, and it does not replace an antivirus. Keep your own backups, at least one of them not connected to the computer.
+Dir3 lowers a risk. It cannot stop or undo every attack. It does not decrypt files that ransomware has encrypted: it brings files back from copies that it made before, while they were in a protected folder. It does not replace an antivirus. Keep your own backups, at least one of them not connected to the computer.
 
 ## 7. No warranty
 
@@ -42,9 +44,11 @@ As far as the law allows, the maker of Dir3 is not liable for lost data, lost pr
 
 These terms take away no right that the law of your country gives you as a consumer. If one term is invalid, the others still apply.
 
-## 10. This version, and the end
+## 10. New versions, and the end
 
-These terms are for this version of Dir3. A later version may come with other terms. The licence ends if you break it. You must then stop using Dir3 and stop passing it on.
+Dir3 installs new versions by itself, unless you switch that off in its settings. It does so only as long as these terms stay the same. A version with other terms does not install itself: you install it, and you can read its terms in the setup before that.
+
+The licence ends if you break it. You must then stop using Dir3 and stop passing it on.
 
 This English text is the one that counts. A translation is only a help for reading.
 
