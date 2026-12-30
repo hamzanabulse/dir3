@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>Version</td>
-<td>1.1.0, 29 December 2026</td>
+<td>1.1.1, 30 December 2026</td>
 </tr>
 <tr>
 <td>Price</td>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td>Size</td>
-<td>45 MB to download, about 166 MB installed</td>
+<td>45 MB to download, about 167 MB installed</td>
 </tr>
 <tr>
 <td>First start</td>
@@ -105,8 +105,8 @@
 </ul>
 <h2>How it was tested</h2>
 <ul>
-<li>Before a release, 1143 automatic tests of the engine and 520 of the setup have to pass.</li>
-<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 17 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte. Version 1.1.0 was also made to update itself there: from a page with a wrong signature, over a line that broke in the middle, with a restart of Windows in the middle of the installation, and to a version that does not start, after which the earlier one came back by itself. Its window was opened 300 times in a row.</li>
+<li>Before a release, 1389 automatic tests of the engine and 522 of the setup have to pass.</li>
+<li>The real installer and the installed service were tried in Windows Sandbox (Windows 11, version 24H2), a separate Windows that is thrown away after every run: installing, updating, repairing and removing, 21 harmless practice attacks, 77 dangerous commands, attempts to switch Dir3 off, and a restart of Windows while an attack was waiting for an answer and the attacking program came back together with Windows. All 77 commands were held before they had done anything. The fastest attacks had scrambled every file before they were stopped. In all of them every damaged file came back byte for byte. Version 1.1.0 was also made to update itself there: from a page with a wrong signature, over a line that broke in the middle, with a restart of Windows in the middle of the installation, and to a version that does not start, after which the earlier one came back by itself. Its window was opened 300 times in a row. Version 1.1.1 was tried there with a real Microsoft SQL Server 2022 as well (LocalDB, the engine of the Express edition) that went on writing bills while Dir3 copied its databases. In two rounds, all 58 copies of databases on one disk, or on two disks side by side, opened in SQL Server, and their bills added up. The sandbox can also have a disk that is only a file on another disk, and Windows cannot catch such a pair in one moment: of 28 copies of databases spread over the two, 26 opened.</li>
 <li>Not tried yet: real ransomware, Windows 10, safe mode, a network of several real computers, and weeks of daily work.</li>
 </ul>
 <h2>If you want to test it</h2>

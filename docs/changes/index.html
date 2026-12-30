@@ -24,6 +24,37 @@
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main"><div class="wide page"><div class="prose"><h1>What is new in Dir3</h1>
+<h2>1.1.1</h2>
+<p>30 December 2026</p>
+<p>This version is about databases of Microsoft SQL Server, which many programs for accounting, tills and stock use.</p>
+<ul>
+<li><strong>Dir3 now finds them by itself.</strong> It reads in the settings of SQL Server where the databases lie, also when that is the standard folder below “Program Files”, and it finds databases that lie deep inside other folders. Until now it missed those. When the data and the log of a database lay in two folders, it often protected only the folder with the data. After the update Dir3 searches all disks once and protects what it finds. If it leaves a folder out, for example because there are more than a dozen with old copies, the history names it.</li>
+<li><strong>All files of a database are copied in the same moment.</strong> An SQL Server database has at least two files, the data (.mdf) and the log (.ldf), and SQL Server opens them only when they fit together. Dir3 used to copy one disk after the other. When the two files were on different disks, the copy often could not be opened.</li>
+<li><strong>They come back together as well.</strong> After an attack, and when you bring a folder back as it was earlier, all files of a database come back as they were in the same moment, also a file that was not hit. SQL Server does not open a mixture of an old and a new file. Or it does open it, and the newest entries are missing without a word, which is worse. The file that was there before is kept with the incident. If only the log was hit and no copy of it fits the data, Dir3 leaves the healthy data as it is and says what can be done. If you bring back only one file of a database by hand, the history names the others that belong to it, and their time.</li>
+<li><strong>The last state is kept.</strong> When SQL Server stops, or closes a database, Dir3 copies its last state within about a quarter of an hour, all files of it together.</li>
+</ul>
+<p><strong>Repaired</strong></p>
+<ul>
+<li>A database with many scanned papers in it could be taken for scrambled. Dir3 then passed over its newest copies when it brought the database back.</li>
+<li>In a risky moment Dir3 asks you about programs it does not know. A small program of Windows itself could be among them, when it ended within a few thousandths of a second. Dir3 now finds out first whose it is.</li>
+<li>When many big programs were being read at the same moment, a signed program that touched a hidden bait file could stay frozen without a message. It now goes on as soon as Dir3 knows who made it.</li>
+<li>In rare cases a program could pass for another one that somebody had signed. Dir3 now asks Windows which file really runs.</li>
+<li>When several programs attack together, Dir3 now stops all of them before the alarm appears, and not one after the other.</li>
+<li>Right after an alarm, Dir3 could take the attacker’s next program for a known one. It now asks you about that one as well.</li>
+<li>Windows gives the number of a program that has ended to the next program that starts. When an attacker’s program was already over, Dir3 could freeze an innocent one that had got its number. It now looks at when each of them started.</li>
+<li>When two parts of a signed program touched hidden bait files in the very moment in which Dir3 met it for the first time, it could be frozen. Dir3 now weighs these signs again as soon as it knows who made the program.</li>
+<li>When an alarm about an order against the backups turned into an alarm about scrambled files, Dir3 looked only one minute back. Papers that the same program had ruined before that were on no list and did not come back. It now looks back to the first sign.</li>
+<li>Some ransomware ruins only parts of each file and waits a few seconds after the first ones. Of kinds whose inside Dir3 does not know, such as drawings, old Word and Excel files and the data of special programs, those first files could be kept once more as good ones before anything was noticed. They were then on no list and did not come back. After an alarm, Dir3 now compares its last copies of them once more and brings back the one from before the attack. It also looks closely at every file that was changed or renamed in the minute before the first sign, even if its old date was put back.</li>
+<li>A program that you had allowed for good could be frozen together with others that worked on your files at the same time. And what you said about one alarm could also count for another one in which the same program stood.</li>
+<li>When a part of Windows reached for several files of Dir3 in the same moment, it could be frozen. It now only hears that these files are in use.</li>
+<li>When several programs attack together, the alarm now says of the right one that it was frozen.</li>
+<li>When you put several of your files into the recycle bin, or a cloud program deleted some, while a backup program that nobody has signed was laying its new files, Dir3 could freeze the backup program. It now finds out first who took the files away.</li>
+<li>Later on the day of an attack, an honest program that nobody has signed could be taken for one more attacker, only because it kept a file to itself for a moment: what had been seen of the first one still counted. That no longer happens.</li>
+<li>If two alarms are about the same program, stopping it in one of them now closes the other one too. If you let it go on in one of them, it stays frozen until you have answered the other one as well, and the history now says so.</li>
+<li>Sometimes another program holds the file of a program that you stopped, and Dir3 cannot move it away. Dir3 now tries longer, and the history names the file that stayed.</li>
+<li>Databases that their program locks could fill the disk with the saved copies. Their first copy now waits until there is room for it, as with every other file. When less than 2 GB is free, on a small disk less than a fiftieth of it, Dir3 stops copying and tells you.</li>
+</ul>
+<p>If the data and the log of your database are on two disks, copies made by older versions may not open. The first copy after the update is right. And keep the backup of SQL Server or of your program running as well. Let it write into a folder that Dir3 protects.</p>
 <h2>1.1.0</h2>
 <p>29 December 2026</p>
 <p><strong>New</strong></p>
