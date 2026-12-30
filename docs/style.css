@@ -399,6 +399,31 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .made-by p + p { margin-top: 14px }
 @media (max-width: 520px) { .ask-us { grid-template-columns: minmax(0, 1fr) } .ask-us .button { width: 100% } .book .ask-box, .ask-top .card { padding: 20px 18px } }
 
+/* what we do for money, and its prices */
+.prices { list-style: none; padding: 0; margin: 0 0 16px }
+.prices li { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 11px 0; border-top: 1px solid var(--line) }
+.prices a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: .28em }
+.prices a:hover { color: var(--blue); text-decoration-color: currentColor }
+.prices b { flex: none; max-width: 52%; text-align: end }
+.ask-top .card .prices + p { margin-top: 0 }
+.ask-top .card p:last-child { margin: 18px 0 0 }
+.ask-top .card p .button { margin-bottom: 0 }
+.rules { padding-block: clamp(30px, 4vw, 46px) }
+.rules .points { margin-top: 0 }
+.jobs { list-style: none; padding: 0; margin: 36px 0 0 }
+.job { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 16px var(--gap); padding: 34px 0 46px; border-top: 1px solid var(--line) }
+.job:last-child { padding-bottom: 0 }
+.job h3 { font-size: 1.4rem }
+.job .fee { margin-top: 10px; font-size: 1.75rem; font-weight: 700; line-height: 1.3; color: var(--blue) }
+.job .fee + .soft { margin-top: 4px; font-size: .95em; color: var(--soft) }
+.job .go { margin-top: 20px }
+.job > div:last-child { max-width: 42em }
+.job .plain { list-style: disc; padding-inline-start: 1.2em; margin-top: 14px }
+.job .plain li + li { margin-top: 8px }
+.job .plain li::marker { color: var(--blue) }
+.job .pay { margin-top: 18px; padding-inline-start: 1.1em; border-inline-start: 3px solid var(--blue); color: var(--soft) }
+@media (max-width: 860px) { .job { display: flex; flex-direction: column; gap: 0; padding: 28px 0 36px } .job > div { display: contents } .job .fee + .soft { margin-bottom: 4px } .job > div:last-child > p:first-child { margin-top: 12px } .job .go { order: 9 } }
+
 .ask { margin-top: 30px; border-top: 1px solid var(--line) }
 .ask details { border-bottom: 1px solid var(--line) }
 .ask summary { cursor: pointer; font-weight: 700; padding: 14px 0; list-style-position: outside; margin-inline-start: 1.2em }

@@ -48,9 +48,9 @@
   addEventListener('click', e => { if (!pressed && e.target.closest?.('a[href$="/Dir3Setup.exe"]')) { pressed = true; tell('go'); } }, true);
 
   // Microsoft Clarity. Not where people have to be asked first (the European Union, Iceland, Liechtenstein, Norway, Switzerland, the United Kingdom), not where we
-  // do not know the country, not on the page for people whose files were just encrypted, not on the page where you ask for a consultation, and not on the page with
+  // do not know the country, not on the page for people whose files were just encrypted, not on the pages where you ask for a consultation or an offer, and not on the page with
   // the ten questions: it says that the answers never leave it.
-  if ('XX AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LT LU LV MT NL NO PL PT RE RO SE SI SK'.split(' ').includes(land) || way[0] === 'encrypted' || way[0] === 'check' || way[0] === 'consult') return;
+  if ('XX AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LT LU LV MT NL NO PL PT RE RO SE SI SK'.split(' ').includes(land) || way[0] === 'encrypted' || ['check', 'consult', 'services'].includes(way[0])) return;
   // Without cookies: Clarity starts in the way it offers for that, its script is fetched without one, and what is typed into a form stays hidden.
   const clarity = window.clarity = function (what, how) { if (what === 'start') how.track = false; (clarity.q ??= []).push(arguments); };
   clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });

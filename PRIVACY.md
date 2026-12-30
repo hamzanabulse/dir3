@@ -33,7 +33,7 @@ The website of Dir3 is on GitHub Pages. It sets no cookies. GitHub, which runs t
 
 Microsoft sees your internet address. It keeps the replays for 30 days, some of them for up to nine months, and the maps for up to nine months. It may also use what it receives for its own products and for advertising, as described in [Microsoft’s privacy statement](https://privacy.microsoft.com/en-us/privacystatement).
 
-Clarity does not run on the page for people whose files were just encrypted. It does not run on the page with the ten questions either, so your answers there are sent to nobody, and not on [the page for the free consultation](https://dir3.app/consult/). It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
+Clarity does not run on the page for people whose files were just encrypted. It does not run on the page with the ten questions either, so your answers there are sent to nobody, and not on the pages for [the free consultation](https://dir3.app/consult/) and for [our services](https://dir3.app/services/). It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
 
 Google also shows the maker of Dir3 which searches this website appeared in, how often and in which countries, and GitHub shows how often the project page was opened. These are totals as well.
 
@@ -41,9 +41,11 @@ Google also shows the maker of Dir3 which searches this website appeared in, how
 
 **News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger sees your internet address then. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
 
-**When you ask for a free consultation.** Nothing is sent before you tick the box and press the button. Your name and your e-mail address are needed. The phone number, the country, the subject, the day and your own words are up to you. We use them for one thing: to answer you and to prepare the talk. The reason we may do that is your consent, the tick. You do not get on any list of letters through this, and nobody else gets what you wrote.
+**When you ask for a free consultation or an offer.** Nothing is sent before you tick the box and press the button. Your name and your e-mail address are needed. The phone number, the country, the subject, the day and your own words are up to you. We use them for one thing: to answer you and to prepare the talk or the offer. The reason we may do that is your consent, the tick. You do not get on any list of letters through this, and nobody else gets what you wrote.
 
 The way it takes: your browser hands your words to Hostinger Reach, a service of the company that also runs our mailbox. It turns them into one letter to [info@dir3.app](mailto:info@dir3.app). Hostinger sees your internet address then. Your words may be stored outside your country. In Hostinger Reach each new request takes the place of the one before it. The letter stays in our mailbox until the matter is settled or you ask us to delete it. You may ask at any time what we have from you, have it corrected or deleted, or take your consent back: one line to [info@dir3.app](mailto:info@dir3.app) is enough. If you do not want to use the form, write to that address directly.
+
+**When you order work from us.** Through the connection that you open, we see what is on your screen, and that can be data of your customers. We use it only for this work and pass it on to nobody. If a file has to be copied out, the offer says which one, where it goes and when it is deleted. We keep the offer, your yes, the report and the invoice for as long as the law asks, also when you have the rest deleted.
 
 ## Who is responsible
 
@@ -53,7 +55,7 @@ Dir3 is made by one person, who publishes under the GitHub account [hamzanabulse
 
 Everybody can read what you write in an issue on GitHub. Take out names, addresses and phone numbers first, from pictures too. A private report of a security hole is kept at GitHub. Apart from GitHub, only you and the maker of Dir3 can read it. What you send is used only to answer you and to repair faults.
 
-**A letter to [info@dir3.app](mailto:info@dir3.app)** lies in a mailbox at Hostinger, the company that runs the mail service. The maker of Dir3 reads it and uses it only to answer you and to repair faults. It is deleted when you ask for that. Please send no passwords and no papers of other people.
+**A letter to [info@dir3.app](mailto:info@dir3.app)** lies in a mailbox at Hostinger, the company that runs the mail service. The maker of Dir3 reads it and uses it only to answer you, to do work that you have ordered, and to repair faults. It is deleted when you ask for that. Only the papers of an order are kept longer, as described above under “When you order work from us”. Please send no passwords and no papers of other people.
 
 A report stays on GitHub until it is deleted. You can change or delete your own words there at any time. If you want a whole report removed, say so in it, and it will be deleted.
 
@@ -66,7 +68,7 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 
 If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
 
-30 December 2026: the website has a form for a free consultation, in the way described above under “When you ask for a free consultation”.
+30 December 2026: the website has a form for a free consultation or an offer, in the way described above under “When you ask for a free consultation or an offer”. What happens to your data when you order work from us stands there too.
 
 29 December 2026, version 1.1.0: Dir3 asks for an e-mail address at the first start, and it downloads and installs new versions by itself.
 
