@@ -1,6 +1,6 @@
 # Privacy
 
-Last changed: 29 December 2026
+Last changed: 30 December 2026
 
 **In short:** Dir3 works on your computer. One thing goes from it to the maker of Dir3: the e-mail address you enter at the first start. No files, no names of files and nothing about your computer go with it. The maker also sees whether one of our letters was opened and which link in it was pressed. Beyond that there are a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). On the website, Microsoft Clarity also shows the maker how the pages are used. There is no account.
 
@@ -33,13 +33,17 @@ The website of Dir3 is on GitHub Pages. It sets no cookies. GitHub, which runs t
 
 Microsoft sees your internet address. It keeps the replays for 30 days, some of them for up to nine months, and the maps for up to nine months. It may also use what it receives for its own products and for advertising, as described in [Microsoft’s privacy statement](https://privacy.microsoft.com/en-us/privacystatement).
 
-Clarity does not run on the page for people whose files were just encrypted. It does not run on the page with the ten questions either, so your answers there are sent to nobody. It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
+Clarity does not run on the page for people whose files were just encrypted. It does not run on the page with the ten questions either, so your answers there are sent to nobody, and not on [the page for the free consultation](https://dir3.app/consult/). It does not run when the time zone of your computer belongs to the European Union, Iceland, Liechtenstein, Norway, Switzerland or the United Kingdom. It does not run when your browser asks not to be tracked, or when you have [switched it off](https://dir3.app/numbers/#out) together with the counting. The program Dir3 has nothing to do with Clarity and sends nothing there.
 
 Google also shows the maker of Dir3 which searches this website appeared in, how often and in which countries, and GitHub shows how often the project page was opened. These are totals as well.
 
 **The number of downloads** on the first page comes from GitHub. Your browser asks GitHub for it when the page opens, and again every five minutes while you look at it. GitHub sees your internet address, as it does for the page itself.
 
 **News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger sees your internet address then. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
+
+**When you ask for a free consultation.** Nothing is sent before you tick the box and press the button. Your name and your e-mail address are needed. The phone number, the country, the subject, the day and your own words are up to you. We use them for one thing: to answer you and to prepare the talk. The reason we may do that is your consent, the tick. You do not get on any list of letters through this, and nobody else gets what you wrote.
+
+The way it takes: your browser hands your words to Hostinger Reach, a service of the company that also runs our mailbox. It turns them into one letter to [info@dir3.app](mailto:info@dir3.app). Hostinger sees your internet address then. Your words may be stored outside your country. In Hostinger Reach each new request takes the place of the one before it. The letter stays in our mailbox until the matter is settled or you ask us to delete it. You may ask at any time what we have from you, have it corrected or deleted, or take your consent back: one line to [info@dir3.app](mailto:info@dir3.app) is enough. If you do not want to use the form, write to that address directly.
 
 ## Who is responsible
 
@@ -61,6 +65,8 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 ## Changes
 
 If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
+
+30 December 2026: the website has a form for a free consultation, in the way described above under “When you ask for a free consultation”.
 
 29 December 2026, version 1.1.0: Dir3 asks for an e-mail address at the first start, and it downloads and installs new versions by itself.
 

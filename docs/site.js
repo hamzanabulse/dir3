@@ -77,7 +77,7 @@
   // the letters: the address goes to the company that sends them, and only when the button is pressed
   const news = document.querySelector('[data-news]');
   if (news) {
-    const field = news.elements.email, button = news.querySelector('button'), said = document.querySelector('.said'), words = k => document.querySelector(`[data-say="${k}"]`).innerHTML;
+    const field = news.elements.email, button = news.querySelector('button'), box = news.closest('.news'), said = box.querySelector('.said'), words = k => box.querySelector(`[data-say="${k}"]`).innerHTML;
     const say = k => { said.className = 'said ' + k; said.innerHTML = k ? words(k) : ''; field.setAttribute('aria-invalid', k === 'bad'); };
     field.addEventListener('input', () => { if (said.className !== 'said ') say(''); });
     news.addEventListener('submit', async e => {
