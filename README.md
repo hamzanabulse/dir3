@@ -8,6 +8,8 @@
 
 ### [Download Dir3Setup.exe](https://github.com/hamzanabulse/dir3/releases/latest/download/Dir3Setup.exe)
 
+or in PowerShell: `winget install dir3 -s winget`
+
 Windows 11 and Windows 10 (1809 or later), 64-bit Intel or AMD · 13 languages · free for private use and at work
 
 [Website](https://dir3.app/) · [Questions and answers](https://dir3.app/questions/) · [My files are encrypted, what now?](https://dir3.app/encrypted/) · [Blog](https://dir3.app/blog/) · [العربية](README.ar.md)
@@ -93,7 +95,7 @@ One thing goes to the maker of Dir3: the e-mail address you enter at the first s
 
 ## Check your download
 
-Get Dir3 only from [this page](https://github.com/hamzanabulse/dir3/releases) or from the [website](https://dir3.app/). Your browser may hold the file back, because few people have downloaded it so far. Open the list of downloads and choose to keep it. In Microsoft Edge, point at the file in that list, click the three dots and “Keep”, then the small arrow beside “Delete”, and choose “Keep anyway”. Then compare the SHA-256 hash of your file with the one in `SHA256SUMS.txt` of the same release:
+Get Dir3 only from [this page](https://github.com/hamzanabulse/dir3/releases) or from the [website](https://dir3.app/), or let winget fetch it: it takes the same file from here and compares its hash by itself. Your browser may hold the file back, because few people have downloaded it so far. Open the list of downloads and choose to keep it. In Microsoft Edge, point at the file in that list, click the three dots and “Keep”, then the small arrow beside “Delete”, and choose “Keep anyway”. Then compare the SHA-256 hash of your file with the one in `SHA256SUMS.txt` of the same release:
 
 ```powershell
 Get-FileHash .\Dir3Setup.exe
@@ -130,6 +132,12 @@ Run these commands in PowerShell as an administrator. The first installs or upda
 ```
 
 If you call `Dir3Setup.exe` directly, PowerShell does not wait for it, and `$LASTEXITCODE` does not hold its exit code.
+
+Dir3 is also in winget, under the name `hamzanabulse.Dir3`. winget installs it without a window too:
+
+```powershell
+winget install --id hamzanabulse.Dir3 --exact --source winget
+```
 
 - **A quiet installation protects from the first minute:** the desktop, the documents and the pictures of everybody who has an account on the computer, then folders with databases or many documents. The folders of somebody who signs in later for the first time follow within a quarter of an hour. The first person who opens the window of Dir3 is asked for an e-mail address, once for the whole computer. The protection does not wait for that.
 - **Every computer updates itself,** also when a password is set. If you want to decide about new versions yourself, choose “Only tell me” under “Settings”.

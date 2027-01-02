@@ -8,6 +8,8 @@
 
 ### [تنزيل Dir3Setup.exe](https://github.com/hamzanabulse/dir3/releases/latest/download/Dir3Setup.exe)
 
+أو بسطر واحد في PowerShell:&rlm; `winget install dir3 -s winget`
+
 ويندوز 11 وويندوز 10 (إصدار 1809 أو أحدث)، 64 بت بمعالج Intel أو AMD&rlm; · 13 لغة · مجاني للاستعمال الشخصي وفي العمل
 
 [الموقع](https://dir3.app/ar/) · [أسئلة وأجوبة](https://dir3.app/ar/questions/) · [ملفاتي مشفّرة، ماذا أفعل؟](https://dir3.app/ar/encrypted/) · [المدونة](https://dir3.app/ar/blog/) · [English](README.md)
@@ -100,7 +102,7 @@
 
 ## تأكد من الملف
 
-خذ درع من [هذه الصفحة](https://github.com/hamzanabulse/dir3/releases) أو من [الموقع](https://dir3.app/ar/) فقط. قد يحجز المتصفح الملف، لأن قليلين نزّلوه حتى الآن. افتح قائمة التنزيلات واختر أن تحتفظ به. في متصفح إيدج (Edge) ضع المؤشر على الملف في القائمة، وانقر النقاط الثلاث ثم «احتفاظ» (Keep)، ثم انقر السهم الصغير بجانب «حذف» واختر «الاحتفاظ على أي حال» (Keep anyway). ثم قارن رقم SHA-256 لملفك بالرقم المكتوب في `SHA256SUMS.txt` في الإصدار نفسه:
+خذ درع من [هذه الصفحة](https://github.com/hamzanabulse/dir3/releases) أو من [الموقع](https://dir3.app/ar/) فقط، أو اترك winget تجلبه: تأخذ الملف نفسه من هنا وتقارن رقمه وحدها. قد يحجز المتصفح الملف، لأن قليلين نزّلوه حتى الآن. افتح قائمة التنزيلات واختر أن تحتفظ به. في متصفح إيدج (Edge) ضع المؤشر على الملف في القائمة، وانقر النقاط الثلاث ثم «احتفاظ» (Keep)، ثم انقر السهم الصغير بجانب «حذف» واختر «الاحتفاظ على أي حال» (Keep anyway). ثم قارن رقم SHA-256 لملفك بالرقم المكتوب في `SHA256SUMS.txt` في الإصدار نفسه:
 
 ```powershell
 Get-FileHash .\Dir3Setup.exe

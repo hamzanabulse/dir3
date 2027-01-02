@@ -219,6 +219,9 @@ section > .wide > h2 { font-size: clamp(1.8rem, 3.6vw, 2.9rem); letter-spacing: 
 #get .steps p { margin-top: 12px }
 .aside { margin-top: 24px; padding-inline-start: 1.4em; border-inline-start: 3px solid var(--line); color: var(--soft) }
 .card .mono { word-break: break-all }
+.card + .card { margin-top: 18px }
+.card.line p:first-child { margin: 0 }
+.card.line pre + p { margin-top: 14px }
 pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; border-radius: 6px; overflow-x: auto; margin-top: 14px; text-align: left }
 .steps { padding-inline-start: 1.5em; margin-top: 26px; max-width: 46em }
 .steps li { padding-inline-start: .4em }
@@ -290,6 +293,13 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .post .prose li + li { margin-top: 9px }
 .post ol li::marker { font-weight: 700; color: var(--blue) }
 .post .aside { margin-top: 54px; font-size: .95em }
+.now { margin-top: 34px; padding: 22px 24px 20px; background: var(--tint); border: 1px solid var(--line); border-radius: 10px }
+.post .prose .now p { margin: 0 }
+.post .prose .now p + p { margin-top: 8px }
+.post .prose .now .go { margin-top: 18px }
+.post .prose .now .mind { margin-top: 14px; font-size: .92em; color: var(--soft) }
+.post .prose .now .mind + .mind { margin-top: 4px }
+.away .now .mind { display: none }
 .toc { position: sticky; top: calc(var(--bar) + 30px); align-self: start; font-size: .95em; line-height: 1.45 }
 .toc p { font-weight: 700 }
 .toc ol { list-style: none; padding: 0; margin-top: 8px; border-inline-start: 1px solid var(--line) }
