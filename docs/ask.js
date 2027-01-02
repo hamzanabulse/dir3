@@ -23,7 +23,7 @@
     };
     if (f.day) f.day.min = `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
     // a button beside a service chooses it in the list; the link itself goes to the form
-    for (const a of document.querySelectorAll('[data-want]')) a.addEventListener('click', () => { if (f.want && +a.dataset.want) { f.want.selectedIndex = +a.dataset.want; fresh(); } });
+    for (const a of document.querySelectorAll('[data-want]')) a.addEventListener('click', () => { if (f.want) { f.want.selectedIndex = +a.dataset.want; fresh(); } });
     for (const b of letter.querySelectorAll('[data-go]')) b.addEventListener('click', go[b.dataset.go]);
     const count = () => { left.textContent = f.words.maxLength - f.words.value.length; }; f.words.addEventListener('input', count); addEventListener('pageshow', count);
     form.addEventListener('input', () => { if (filled(f.name)) { f.name.removeAttribute('aria-invalid'); say(box, ''); } fresh(); });

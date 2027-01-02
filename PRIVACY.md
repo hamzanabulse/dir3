@@ -75,3 +75,5 @@ If something here changes, it is noted below. A change in the program is also in
 29 December 2026, version 1.1.0: Dir3 asks for an e-mail address at the first start, and it downloads and installs new versions by itself.
 
 28 December 2026: the website counts visits and presses on the download button, in the way described above under “How we count”. It also uses Microsoft Clarity, in the way described under “How the pages are used”.
+
+27 December 2026, version 1.0.1: the website shows the number of downloads, and you can sign up for news by e-mail.

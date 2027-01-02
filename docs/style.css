@@ -372,8 +372,8 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .news input[aria-invalid=true] { border-color: var(--red) }
 .news .button { font-family: inherit; font-size: inherit; border: 0; cursor: pointer; white-space: nowrap }
 .news .button:disabled { opacity: .55; cursor: default; transform: none; filter: none }
-.said:empty { display: none }
 .said { margin-top: 12px }
+.said:empty { margin: 0 }
 .said:is(.bad, .fail) { color: var(--red) }
 .said.done { margin-top: 0; padding-inline-start: 18px; border-inline-start: 3px solid var(--blue); max-width: 34em }
 @media (max-width: 860px) { .news .wide { grid-template-columns: minmax(0, 1fr) } }
@@ -395,7 +395,6 @@ pre { background: var(--deep); color: var(--deep-ink); padding: 13px 16px; borde
 .ask-us .go .soft { margin-top: 10px }
 .ask-box .button { display: inline-block; margin: 0; border: 0; font: 700 1.05rem/1.5 var(--text); cursor: pointer }
 html:not(.js) .ask-us, .js .ask-none, .letter[hidden] { display: none }
-.ask-box .said:empty { display: block; margin: 0 }
 /* the finished e-mail, which the visitor sends himself */
 .letter { margin-top: 24px; padding-top: 20px; border-top: 3px solid var(--blue) }
 .letter:focus { outline: none }
