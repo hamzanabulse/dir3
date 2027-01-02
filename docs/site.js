@@ -84,7 +84,8 @@
       e.preventDefault(); if (button.disabled) return; const email = field.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(email)) { say('bad'); field.focus(); return; }
       button.disabled = true; say('');
-      let r = null; try { r = await fetch(`https://reach.hostinger.com/api/v1/forms/${news.dataset.news}/submit`, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) }); } catch { }
+      let r = null;          // the sender takes only a few addresses an hour in one form: when the first is full or gone, the next one takes it
+      for (const id of news.dataset.news.split(' ')) { try { r = await fetch(`https://reach.hostinger.com/api/v1/forms/${id}/submit`, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) }); } catch { r = null; } if (r?.ok || r?.status === 422) break; }
       button.disabled = false; const k = r?.ok ? 'done' : r?.status === 422 ? 'bad' : 'fail'; say(k); if (k === 'done') news.hidden = true; if (k === 'bad') field.focus();
     });
   }

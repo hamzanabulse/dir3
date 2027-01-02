@@ -1,35 +1,36 @@
-// The form for a free consultation or an offer. What you write is sent once, when you press the button, to Hostinger Reach. That is the service that also sends our letters, and it passes your words on
-// to info@dir3.app as an e-mail. Your address goes on no list, and nothing is stored here. In plain words: https://dir3.app/privacy/
+// The form for a free consultation or an offer. It sends nothing and keeps nothing: it puts what you write into an e-mail, you see the whole text, and you send it yourself,
+// from your own mailbox, to info@dir3.app. In plain words: https://dir3.app/privacy/
 (() => {
-  const two = n => String(n).padStart(2, '0'), one = s => s.replace(/\s+/g, ' ').trim(), now = new Date();
+  const two = n => String(n).padStart(2, '0'), now = new Date(), enc = s => encodeURIComponent(s.toWellFormed?.() ?? s);
+  const zone = () => { const m = -now.getTimezoneOffset(), a = Math.abs(m); return `UTC${m < 0 ? '-' : '+'}${Math.floor(a / 60)}${a % 60 ? ':' + two(a % 60) : ''}`; };
   for (const form of document.querySelectorAll('[data-ask]')) {
-    const f = form.elements, box = form.parentElement, button = form.querySelector('button'), said = box.querySelector('.said'), left = form.querySelector('.left'), words = k => box.querySelector(`[data-say="${k}"]`).innerHTML;
-    const value = k => f[k] ? one(f[k].value) : '', shown = k => !f[k] ? '' : f[k].tagName === 'SELECT' ? f[k].selectedOptions[0].textContent : f[k].value.trim();
-    const say = k => { said.className = 'said ' + k; said.innerHTML = k ? words(k) : ''; };
-    const zone = () => { const m = -now.getTimezoneOffset(), a = Math.abs(m); return `UTC${m < 0 ? '-' : '+'}${Math.floor(a / 60)}${a % 60 ? ':' + two(a % 60) : ''}`; };
+    const f = form.elements, box = form.parentElement, letter = box.querySelector('.letter'), paper = letter.querySelector('textarea'), left = form.querySelector('.left'), { ask: to, sub, page } = form.dataset;
+    const words = k => box.querySelector(`[data-say="${k}"]`), say = (where, k) => { where.querySelector(':scope > .said').innerHTML = k ? words(k).innerHTML : ''; };
+    // what stands in a field; a list in which nothing was chosen counts as empty. A telephone number goes out in the digits 0-9, and in an Arabic line a mark that nobody sees keeps its parts in order
+    const digits = s => s.replace(/[\u0660-\u0669\u06f0-\u06f9]/g, d => d.charCodeAt(0) & 15), filled = x => x.tagName === 'SELECT' ? x.value && x.selectedOptions[0].textContent : (x.type === 'tel' ? digits(x.value) : x.value).replace(/\s+/g, ' ').trim(), rtl = document.documentElement.dir === 'rtl', shown = x => filled(x).replace(/^(?=[+(\d])/, rtl ? '\u200e' : '');
+    const subject = () => [sub, filled(f.about || f.want)].filter(Boolean).join(': ');
+    const text = () => [[...form.querySelectorAll('[data-line]')].filter(filled).map(x => `${x.dataset.line}: ${shown(x)}${x.name === 'part' ? ` (${zone()})` : ''}`).join('\n'), f.words.value.trim(), `(${page})`].filter(Boolean).join('\n\n');
+    const fresh = () => { if (!letter.hidden) { paper.value = text(); paper.style.height = 'auto'; paper.style.height = `${paper.scrollHeight + 2}px`; say(letter, ''); } };
+    const gmail = body => `https://mail.google.com/mail/?view=cm&fs=1&to=${enc(to)}&su=${enc(subject())}&body=${enc(body)}`, mail = body => `mailto:${to}?subject=${enc(subject())}&body=${enc(body.replace(/\n/g, '\r\n'))}`;
+    const copy = async () => { try { await navigator.clipboard.writeText(paper.value); return true; } catch { paper.focus(); paper.select(); return document.execCommand('copy'); } };
+    // buttons and not links: the letter never stands in an address on the page, where a counter of clicks could read it
+    // An address can only be so long, and an Arabic letter counts for six: Windows passes on about 2,000 characters, Google takes about 8,000 on its way through the sign-in. Beyond that the text travels on the clipboard
+    const leave = async (way, most, off) => { let at = way(paper.value), note = 'opened'; if (at.length > most) { if (!await copy()) return say(letter, 'mark'); note = 'long'; at = way(words('paste').textContent); } say(letter, note); off(at); };
+    const go = {
+      open: () => leave(mail, /Windows/.test(navigator.userAgent) ? 2000 : 1e5, at => { location.href = at; }),
+      gmail: () => leave(gmail, 5000, at => { window.open(at, '_blank', 'noopener'); }),
+      async copy() { say(letter, await copy() ? 'copied' : 'mark'); },
+    };
     if (f.day) f.day.min = `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
     // a button beside a service chooses it in the list; the link itself goes to the form
-    for (const a of document.querySelectorAll('[data-want]')) a.addEventListener('click', () => { if (f.want) f.want.selectedIndex = +a.dataset.want; });
-    f.words.addEventListener('input', () => { left.textContent = f.words.maxLength - f.words.value.length; });
-    form.addEventListener('input', () => { if (said.classList.contains('bad')) say(''); for (const x of form.querySelectorAll('[aria-invalid]')) x.removeAttribute('aria-invalid'); });
-    // when the service does not answer: the same words as a letter in your own mail program
-    const letter = () => `mailto:${form.dataset.mail}?subject=${encodeURIComponent(document.querySelector('h1').textContent.trim().slice(0, 90))}&body=${encodeURIComponent([...form.querySelectorAll('label[for]')].map(l => [l.textContent.trim(), document.getElementById(l.htmlFor)]).filter(([, x]) => x.type !== 'checkbox' && x.value.trim()).map(([l, x]) => `${l}: ${shown(x.name)}`).join('\n'))}`;
-    const failed = () => { say('fail'); const a = said.querySelector('[data-letter]'); if (a) a.href = letter(); };
-    form.addEventListener('submit', async e => {
-      e.preventDefault(); if (button.disabled) return;
-      const wrong = [!value('name') && f.name, !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(value('mail')) && f.mail, !f.yes.checked && f.yes].filter(Boolean);
-      if (wrong.length) { for (const x of wrong) x.setAttribute('aria-invalid', 'true'); say('bad'); wrong[0].focus(); return; }
-      if (f.empty.value) return failed();          // only a machine fills in the hidden field; should a person ever get here, there is still the letter
-      const who = [value('name').slice(0, 40), value('mail'), value('phone'), one(`${value('land').slice(0, 24)} ${zone()}`), one(`${value('day')} ${value('part')}`), value('how'), value('about') || value('want'), form.dataset.page].filter(Boolean).join(' | ').slice(0, 255);
-      button.disabled = true; say(''); let r = null;
-      // the service takes only a few requests an hour in one form: when the first is full, the same words go to the next
-      for (const id of form.dataset.ask.split(' ')) {
-        try { r = await fetch(`https://reach.hostinger.com/api/v1/forms/${id}/submit`, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: form.dataset.mail, name: who, surname: value('words').slice(0, 250) || '(بلا رسالة)' }) }); } catch { r = null; }
-        if (r?.ok) break;
-      }
-      button.disabled = false;
-      if (r?.ok) { say('done'); form.hidden = true; said.focus(); return; }
-      failed();
+    for (const a of document.querySelectorAll('[data-want]')) a.addEventListener('click', () => { if (f.want && +a.dataset.want) { f.want.selectedIndex = +a.dataset.want; fresh(); } });
+    for (const b of letter.querySelectorAll('[data-go]')) b.addEventListener('click', go[b.dataset.go]);
+    const count = () => { left.textContent = f.words.maxLength - f.words.value.length; }; f.words.addEventListener('input', count); addEventListener('pageshow', count);
+    form.addEventListener('input', () => { if (filled(f.name)) { f.name.removeAttribute('aria-invalid'); say(box, ''); } fresh(); });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!filled(f.name)) { f.name.setAttribute('aria-invalid', 'true'); say(box, 'bad'); f.name.focus(); return; }
+      letter.hidden = false; fresh(); letter.scrollIntoView({ block: 'start' }); letter.focus({ preventScroll: true });
     });
   }
 })();

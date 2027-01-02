@@ -1,6 +1,6 @@
 # Privacy
 
-Last changed: 30 December 2026
+Last changed: 2 January 2027
 
 **In short:** Dir3 works on your computer. One thing goes from it to the maker of Dir3: the e-mail address you enter at the first start. No files, no names of files and nothing about your computer go with it. The maker also sees whether one of our letters was opened and which link in it was pressed. Beyond that there are a few totals, for example how often the setup file was downloaded, and everybody can see [the same numbers](https://dir3.app/numbers/). On the website, Microsoft Clarity also shows the maker how the pages are used. There is no account.
 
@@ -41,9 +41,9 @@ Google also shows the maker of Dir3 which searches this website appeared in, how
 
 **News by e-mail.** Nothing is sent before you type your address and press the button. Then your browser hands the address to Hostinger, the company that sends the letters. Hostinger sees your internet address then. Hostinger keeps it for us, together with the day you signed up and the language of the letters. You get one letter with a button, and you are on the list only after you have pressed it. Hostinger shows the maker of Dir3 whether a letter was opened and which link in it was pressed. The address is used for these letters only and is given to nobody else. Every letter has a link to unsubscribe. If you want your address deleted, write to [info@dir3.app](mailto:info@dir3.app). More about this: [Hostinger’s privacy policy](https://www.hostinger.com/legal/privacy-policy).
 
-**When you ask for a free consultation or an offer.** Nothing is sent before you tick the box and press the button. Your name and your e-mail address are needed. The phone number, the country, the subject, the day and your own words are up to you. We use them for one thing: to answer you and to prepare the talk or the offer. The reason we may do that is your consent, the tick. You do not get on any list of letters through this, and nobody else gets what you wrote.
+**When you ask for a free consultation or an offer.** The form on our website sends nothing and keeps nothing. On your own computer or phone it turns what you fill in into an e-mail, and you see the whole text. You send it yourself, from your own mailbox, to [info@dir3.app](mailto:info@dir3.app). If you press “Open it in Gmail”, your browser hands the text to Google, which opens it in your mailbox there. Only your name is asked for. The phone number, the country, the subject, the day and your own words are up to you. If you do not want to use the form, write to that address directly.
 
-The way it takes: your browser hands your words to Hostinger Reach, a service of the company that also runs our mailbox. It turns them into one letter to [info@dir3.app](mailto:info@dir3.app). Hostinger sees your internet address then. Your words may be stored outside your country. In Hostinger Reach each new request takes the place of the one before it. The letter stays in our mailbox until the matter is settled or you ask us to delete it. You may ask at any time what we have from you, have it corrected or deleted, or take your consent back: one line to [info@dir3.app](mailto:info@dir3.app) is enough. If you do not want to use the form, write to that address directly.
+We use what you write for one thing: to answer you and to prepare the talk or the offer. We may do that because you asked us to. You do not get on any list of letters through this, and nobody else gets what you wrote. Your e-mail stays in our mailbox, which the company Hostinger runs, until the matter is settled or you ask us to delete it. It may be stored outside your country. You may ask at any time what we have from you, or have it corrected or deleted: one line to [info@dir3.app](mailto:info@dir3.app) is enough.
 
 **When you order work from us.** Through the connection that you open, we see what is on your screen, and that can be data of your customers. We use it only for this work and pass it on to nobody. If a file has to be copied out, the offer says which one, where it goes and when it is deleted. We keep the offer, your yes, the report and the invoice for as long as the law asks, also when you have the rest deleted.
 
@@ -66,9 +66,11 @@ If you send something through Binance Pay, Binance shows the maker of Dir3 your 
 
 ## Changes
 
-If something here changes, it is noted in the [list of changes](CHANGELOG.md) of the version that brings it.
+If something here changes, it is noted below. A change in the program is also in the [list of changes](CHANGELOG.md) of the version that brings it.
 
-30 December 2026: the website has a form for a free consultation or an offer, in the way described above under “When you ask for a free consultation or an offer”. What happens to your data when you order work from us stands there too.
+2 January 2027: the form for a free consultation or an offer sends nothing any more. It puts an e-mail together, and you send it from your own mailbox, as described above under “When you ask for a free consultation or an offer”. Before that, it handed your words to Hostinger Reach, a service of the company that runs our mailbox.
+
+30 December 2026: the website has a form for a free consultation or an offer. What happens to your data when you order work from us is described above too.
 
 29 December 2026, version 1.1.0: Dir3 asks for an e-mail address at the first start, and it downloads and installs new versions by itself.
 
